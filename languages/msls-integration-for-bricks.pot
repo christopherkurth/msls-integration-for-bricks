@@ -1,0 +1,301 @@
+# Copyright (C) 2026 Christopher Kurth
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: MSLS Integration for Bricks 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/msls-integration-for-bricks\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-03T22:48:59+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: msls-integration-for-bricks\n"
+
+#. Plugin Name of the plugin
+#: msls-integration-for-bricks.php
+msgid "MSLS Integration for Bricks"
+msgstr ""
+
+#. Description of the plugin
+#: msls-integration-for-bricks.php
+msgid "Language switcher element and translation links in the Bricks page settings, based on the Multisite Language Switcher."
+msgstr ""
+
+#. Author of the plugin
+#: msls-integration-for-bricks.php
+msgid "Christopher Kurth"
+msgstr ""
+
+#. Author URI of the plugin
+#: msls-integration-for-bricks.php
+msgid "https://christopherkurth.com"
+msgstr ""
+
+#: includes/class-language-switcher.php:72
+msgid "Language Switcher (MSLS)"
+msgstr ""
+
+#: includes/class-language-switcher.php:128
+msgid "List (ul)"
+msgstr ""
+
+#: includes/class-language-switcher.php:129
+msgid "Item (li)"
+msgstr ""
+
+#: includes/class-language-switcher.php:130
+msgid "Link (a)"
+msgstr ""
+
+#: includes/class-language-switcher.php:131
+msgid "Active language"
+msgstr ""
+
+#: includes/class-language-switcher.php:132
+#: includes/class-language-switcher.php:189
+msgid "Icon"
+msgstr ""
+
+#: includes/class-language-switcher.php:164
+msgid "Text"
+msgstr ""
+
+#: includes/class-language-switcher.php:167
+#: includes/class-language-switcher.php:172
+msgid "Description (MSLS)"
+msgstr ""
+
+#: includes/class-language-switcher.php:168
+msgid "Language code (DE, EN)"
+msgstr ""
+
+#: includes/class-language-switcher.php:169
+#: includes/class-language-switcher.php:180
+#: includes/class-language-switcher.php:185
+msgid "None"
+msgstr ""
+
+#: includes/class-language-switcher.php:173
+msgid "When using codes, the MSLS description should start with the code (e.g. DE → Deutsch), so the visible text and the screen reader name match."
+msgstr ""
+
+#: includes/class-language-switcher.php:177
+msgid "Flag"
+msgstr ""
+
+#: includes/class-language-switcher.php:181
+msgid "Before the text"
+msgstr ""
+
+#: includes/class-language-switcher.php:182
+msgid "After the text"
+msgstr ""
+
+#: includes/class-language-switcher.php:194
+msgid "Icon position"
+msgstr ""
+
+#: includes/class-language-switcher.php:197
+#: includes/class-language-switcher.php:203
+msgid "Left"
+msgstr ""
+
+#: includes/class-language-switcher.php:198
+msgid "Right"
+msgstr ""
+
+#: includes/class-language-switcher.php:199
+msgid "Top"
+msgstr ""
+
+#: includes/class-language-switcher.php:200
+msgid "Bottom"
+msgstr ""
+
+#: includes/class-language-switcher.php:214
+msgid "Icon alignment"
+msgstr ""
+
+#: includes/class-language-switcher.php:217
+msgid "Start"
+msgstr ""
+
+#: includes/class-language-switcher.php:218
+#: includes/class-language-switcher.php:222
+msgid "Center"
+msgstr ""
+
+#: includes/class-language-switcher.php:219
+msgid "End"
+msgstr ""
+
+#: includes/class-language-switcher.php:233
+msgid "Icon gap"
+msgstr ""
+
+#: includes/class-language-switcher.php:247
+msgid "Hide current language"
+msgstr ""
+
+#: includes/class-language-switcher.php:249
+msgid "Hides the language of the current page, regardless of the MSLS setting \"Show link to the current language\"."
+msgstr ""
+
+#: includes/class-language-switcher.php:253
+msgid "Only languages with a translation"
+msgstr ""
+
+#: includes/class-language-switcher.php:256
+msgid "Shows a language only if a linked translation exists. You link categories and tags while editing the term. The builder always shows all languages."
+msgstr ""
+
+#: includes/class-language-switcher.php:260
+msgid "Direction"
+msgstr ""
+
+#: includes/class-language-switcher.php:263
+msgid "Horizontal"
+msgstr ""
+
+#: includes/class-language-switcher.php:264
+msgid "Vertical"
+msgstr ""
+
+#: includes/class-language-switcher.php:277
+msgid "Gap between languages"
+msgstr ""
+
+#: includes/class-language-switcher.php:290
+msgid "Label for screen readers"
+msgstr ""
+
+#: includes/class-language-switcher.php:292
+msgid "empty = default text"
+msgstr ""
+
+#: includes/class-language-switcher.php:310
+msgid "Padding"
+msgstr ""
+
+#: includes/class-language-switcher.php:311
+msgid "Margin"
+msgstr ""
+
+#: includes/class-language-switcher.php:312
+msgid "Background"
+msgstr ""
+
+#: includes/class-language-switcher.php:313
+msgid "Border"
+msgstr ""
+
+#: includes/class-language-switcher.php:314
+msgid "Box shadow"
+msgstr ""
+
+#: includes/class-language-switcher.php:315
+msgid "Typography"
+msgstr ""
+
+#: includes/class-language-switcher.php:345
+msgid "Icon size"
+msgstr ""
+
+#: includes/class-language-switcher.php:368
+msgid "Icon color"
+msgstr ""
+
+#: includes/class-language-switcher.php:424
+msgid "Multisite Language Switcher is not active."
+msgstr ""
+
+#: includes/class-language-switcher.php:429
+msgid "No languages are set up in MSLS."
+msgstr ""
+
+#: includes/class-language-switcher.php:444
+msgid "No language to show (current language hidden)."
+msgstr ""
+
+#: includes/class-language-switcher.php:452
+msgid "Choose language"
+msgstr ""
+
+#. translators: %s: Minimum Bricks version.
+#: includes/dependencies.php:54
+#, php-format
+msgid "Bricks (version %s or higher) must be the active theme or the parent theme."
+msgstr ""
+
+#. translators: 1: Minimum Bricks version. 2: Installed Bricks version.
+#: includes/dependencies.php:60
+#, php-format
+msgid "Bricks %1$s or higher is required, version %2$s is installed."
+msgstr ""
+
+#. translators: %s: Minimum MSLS version.
+#: includes/dependencies.php:69
+#, php-format
+msgid "Multisite Language Switcher (version %s or higher) must be active on this site."
+msgstr ""
+
+#. translators: 1: Minimum MSLS version. 2: Installed MSLS version.
+#: includes/dependencies.php:75
+#, php-format
+msgid "Multisite Language Switcher %1$s or higher is required, version %2$s is installed."
+msgstr ""
+
+#. translators: %s: Plugin name.
+#: includes/dependencies.php:119
+#, php-format
+msgid "%s is inactive on this site."
+msgstr ""
+
+#. translators: %d: Post ID.
+#: includes/page-settings.php:264
+#, php-format
+msgid "(no title) #%d"
+msgstr ""
+
+#: includes/page-settings.php:336
+msgid "No translation linked yet."
+msgstr ""
+
+#. translators: %s: Title of the linked page.
+#: includes/page-settings.php:386
+#, php-format
+msgid "Saved: “%s”."
+msgstr ""
+
+#: includes/page-settings.php:389
+msgid "Edit in builder"
+msgstr ""
+
+#: includes/page-settings.php:393
+msgid "Create translation"
+msgstr ""
+
+#. translators: 1: Title of the entry on the target site. 2: Title of the page it is already linked to.
+#: includes/page-settings.php:428
+#, php-format
+msgid "%1$s – linked to “%2$s”"
+msgstr ""
+
+#: includes/page-settings.php:505
+msgid "Translations"
+msgstr ""
+
+#: includes/page-settings.php:512
+msgid "MSLS stores the links. “Apply” writes them live immediately, even if you are working in a Bricks draft."
+msgstr ""
+
+#: includes/page-settings.php:525
+msgid "No link"
+msgstr ""
+
+#: includes/page-settings.php:546
+msgid "Apply"
+msgstr ""

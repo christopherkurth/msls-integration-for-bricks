@@ -1,0 +1,229 @@
+# German (Germany, informal) translation of the MSLS integration for Bricks.
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: MSLS Integration for Bricks\n"
+"PO-Revision-Date: 2026-12-03 00:00+0000\n"
+"Last-Translator: Christopher Kurth\n"
+"Language-Team: German\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: msls-integration-for-bricks\n"
+
+msgid "Language Switcher (MSLS)"
+msgstr "Sprachauswahl MSLS"
+
+msgid "List (ul)"
+msgstr "Liste (ul)"
+
+msgid "Item (li)"
+msgstr "Eintrag (li)"
+
+msgid "Link (a)"
+msgstr "Link (a)"
+
+msgid "Active language"
+msgstr "Aktive Sprache"
+
+msgid "Icon"
+msgstr "Icon"
+
+msgid "Text"
+msgstr "Beschriftung"
+
+msgid "Description (MSLS)"
+msgstr "Beschreibung (MSLS)"
+
+msgid "Language code (DE, EN)"
+msgstr "Sprachkürzel (DE, EN)"
+
+msgid "None"
+msgstr "Keine"
+
+msgid "When using codes, the MSLS description should start with the code (e.g. DE → Deutsch), so the visible text and the screen reader name match."
+msgstr "Bei Kürzeln sollte die MSLS-Beschreibung mit dem Kürzel beginnen (z. B. DE → Deutsch), damit sichtbarer Text und Screenreader-Name zusammenpassen."
+
+msgid "Flag"
+msgstr "Flagge"
+
+msgid "Before the text"
+msgstr "Vor dem Text"
+
+msgid "After the text"
+msgstr "Nach dem Text"
+
+msgid "Icon position"
+msgstr "Icon-Position"
+
+msgid "Left"
+msgstr "Links"
+
+msgid "Right"
+msgstr "Rechts"
+
+msgid "Top"
+msgstr "Oben"
+
+msgid "Bottom"
+msgstr "Unten"
+
+msgid "Icon alignment"
+msgstr "Icon-Ausrichtung"
+
+msgid "Start"
+msgstr "Start"
+
+msgid "Center"
+msgstr "Mitte"
+
+msgid "End"
+msgstr "Ende"
+
+msgid "Hide current language"
+msgstr "Aktuelle Sprache ausblenden"
+
+msgid "Hides the language of the current page, regardless of the MSLS setting \"Show link to the current language\"."
+msgstr "Blendet die Sprache der aktuellen Seite aus, unabhängig von der MSLS-Einstellung „Link zur aktuellen Sprache anzeigen“."
+
+msgid "Only languages with a translation"
+msgstr "Nur Sprachen mit Übersetzung"
+
+msgid "Shows a language only if a linked translation exists. You link categories and tags while editing the term. The builder always shows all languages."
+msgstr "Zeigt eine Sprache nur, wenn es eine verknüpfte Übersetzung gibt. Kategorien und Schlagwörter verknüpfst du beim Bearbeiten des Terms. Im Builder werden immer alle Sprachen gezeigt."
+
+msgid "Direction"
+msgstr "Richtung"
+
+msgid "Horizontal"
+msgstr "Horizontal"
+
+msgid "Vertical"
+msgstr "Vertikal"
+
+msgid "Gap between languages"
+msgstr "Abstand zwischen Sprachen"
+
+msgid "Label for screen readers"
+msgstr "Label für Screenreader"
+
+msgid "empty = default text"
+msgstr "leer = Standardtext"
+
+msgid "Padding"
+msgstr "Padding"
+
+msgid "Margin"
+msgstr "Margin"
+
+msgid "Background"
+msgstr "Hintergrund"
+
+msgid "Border"
+msgstr "Rahmen"
+
+msgid "Box shadow"
+msgstr "Schatten"
+
+msgid "Typography"
+msgstr "Typografie"
+
+msgid "Icon size"
+msgstr "Icon-Größe"
+
+msgid "Icon color"
+msgstr "Icon-Farbe"
+
+msgid "Icon gap"
+msgstr "Abstand Icon"
+
+msgid "Multisite Language Switcher is not active."
+msgstr "Multisite Language Switcher ist nicht aktiv."
+
+msgid "No languages are set up in MSLS."
+msgstr "In MSLS sind keine Sprachen eingerichtet."
+
+msgid "No language to show (current language hidden)."
+msgstr "Keine Sprache zum Anzeigen (aktuelle Sprache ausgeblendet)."
+
+msgid "Choose language"
+msgstr "Sprache wählen"
+
+#. translators: %d: Post ID.
+#, php-format
+msgid "(no title) #%d"
+msgstr "(ohne Titel) #%d"
+
+msgid "No translation linked yet."
+msgstr "Noch keine Übersetzung verknüpft."
+
+#. translators: %s: Title of the linked page.
+#, php-format
+msgid "Saved: “%s”."
+msgstr "Gespeichert: „%s“."
+
+msgid "Edit in builder"
+msgstr "Im Builder bearbeiten"
+
+msgid "Create translation"
+msgstr "Übersetzung anlegen"
+
+#. translators: 1: Title of the entry on the target site. 2: Title of the page it is already linked to.
+#, php-format
+msgid "%1$s – linked to “%2$s”"
+msgstr "%1$s – verknüpft mit „%2$s“"
+
+msgid "Translations"
+msgstr "Übersetzungen"
+
+msgid "MSLS stores the links. “Apply” writes them live immediately, even if you are working in a Bricks draft."
+msgstr "Die Verknüpfungen speichert MSLS. „Übernehmen“ schreibt sie sofort live, auch wenn du in einem Bricks-Entwurf arbeitest."
+
+msgid "No link"
+msgstr "Keine Verknüpfung"
+
+msgid "Apply"
+msgstr "Übernehmen"
+
+#. Plugin Name of the plugin
+msgid "MSLS Integration for Bricks"
+msgstr "MSLS Integration for Bricks"
+
+#. Description of the plugin
+msgid "Language switcher element and translation links in the Bricks page settings, based on the Multisite Language Switcher."
+msgstr "Element Sprachauswahl und Übersetzungs-Verknüpfungen in den Bricks-Seiteneinstellungen auf Basis des Multisite Language Switcher."
+
+#. Author of the plugin
+msgid "Christopher Kurth"
+msgstr "Christopher Kurth"
+
+#. Author URI of the plugin
+msgid "https://christopherkurth.com"
+msgstr "https://christopherkurth.com"
+
+#. translators: %s: Minimum Bricks version.
+#, php-format
+msgid "Bricks (version %s or higher) must be the active theme or the parent theme."
+msgstr "Bricks (Version %s oder neuer) muss das aktive Theme oder das Parent-Theme sein."
+
+#. translators: 1: Minimum Bricks version. 2: Installed Bricks version.
+#, php-format
+msgid "Bricks %1$s or higher is required, version %2$s is installed."
+msgstr "Bricks %1$s oder neuer wird benötigt, installiert ist Version %2$s."
+
+#. translators: %s: Minimum MSLS version.
+#, php-format
+msgid "Multisite Language Switcher (version %s or higher) must be active on this site."
+msgstr "Multisite Language Switcher (Version %s oder neuer) muss auf dieser Site aktiv sein."
+
+#. translators: 1: Minimum MSLS version. 2: Installed MSLS version.
+#, php-format
+msgid "Multisite Language Switcher %1$s or higher is required, version %2$s is installed."
+msgstr "Multisite Language Switcher %1$s oder neuer wird benötigt, installiert ist Version %2$s."
+
+#. translators: %s: Plugin name.
+#, php-format
+msgid "%s is inactive on this site."
+msgstr "%s ist auf dieser Site inaktiv."

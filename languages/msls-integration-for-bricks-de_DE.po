@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: MSLS Integration for Bricks\n"
-"PO-Revision-Date: 2026-12-03 00:00+0000\n"
+"PO-Revision-Date: 2026-12-04 00:00+0000\n"
 "Last-Translator: Christopher Kurth\n"
 "Language-Team: German\n"
 "Language: de_DE\n"
@@ -200,8 +200,8 @@ msgid "Christopher Kurth"
 msgstr "Christopher Kurth"
 
 #. Author URI of the plugin
-msgid "https://christopherkurth.com"
-msgstr "https://christopherkurth.com"
+msgid "https://christopherkurth.com/?utm_source=wordpress&utm_medium=plugin&utm_campaign=msls-integration-for-bricks"
+msgstr "https://christopherkurth.com/?utm_source=wordpress&utm_medium=plugin&utm_campaign=msls-integration-for-bricks"
 
 #. translators: %s: Minimum Bricks version.
 #, php-format

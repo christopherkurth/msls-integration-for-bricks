@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/banner-dark.png">
+  <img src=".github/banner-light.png" alt="MSLS Integration for Bricks – Multilingual WordPress Multisites with Bricks Builder and the Multisite Language Switcher" width="100%">
+</picture>
+
 # MSLS Integration for Bricks
 
 Connects the [Multisite Language Switcher](https://wordpress.org/plugins/multisite-language-switcher/) (MSLS) with [Bricks Builder](https://bricksbuilder.io/): a language switcher element and translation links right inside the Bricks page settings.

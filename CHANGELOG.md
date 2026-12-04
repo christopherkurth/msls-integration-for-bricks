@@ -4,6 +4,18 @@ All notable changes to MSLS Integration for Bricks.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.1] – 2026-12-04
+
+Tested with: WordPress 7.1.5 · MSLS 3.1.0 · Bricks 2.5-rc · PHP 8.4
+
+### Added
+
+- Banner at the top of the README (light and dark variant in `.github/`). The `.github` folder is part of the repository only, not of the release ZIP
+
+### Changed
+
+- `Author URI` in the plugin header with UTM parameters (`utm_source=wordpress`, `utm_medium=plugin`, `utm_campaign=msls-integration-for-bricks`), German translation updated
+
 ## [1.0.0] – 2026-12-03
 
 Tested with: WordPress 7.1.5 · MSLS 3.1.0 · Bricks 2.5-rc · PHP 8.4

@@ -1,0 +1,534 @@
+{
+  "repository": "https://github.com/hampusborgos/country-flags",
+  "version": "",
+  "commit": "c09927e63705529bbf59ca6684cd9b23225dddad",
+  "license": "Public domain (according to the README)",
+  "license_sha256": "",
+  "notice_sha256": "26e879f840fd6252527238ab33b47f786eeb1ef58857b51ec6a5e69df1951f37",
+  "fetched": "2026-12-06",
+  "skipped": [],
+  "locales": [
+    "af",
+    "am",
+    "ar",
+    "arg",
+    "ary",
+    "as",
+    "az",
+    "azb",
+    "bcc",
+    "bel",
+    "bg_BG",
+    "bn_BD",
+    "bo",
+    "bs_BA",
+    "ca",
+    "ca_valencia",
+    "ceb",
+    "ckb",
+    "cs_CZ",
+    "cy",
+    "da_DK",
+    "de_AT",
+    "de_CH",
+    "de_CH_informal",
+    "de_DE",
+    "de_DE_formal",
+    "dsb",
+    "dzo",
+    "el",
+    "en_AU",
+    "en_CA",
+    "en_GB",
+    "en_NZ",
+    "en_US",
+    "en_ZA",
+    "eo",
+    "es_AR",
+    "es_CL",
+    "es_CO",
+    "es_CR",
+    "es_DO",
+    "es_EC",
+    "es_ES",
+    "es_GT",
+    "es_MX",
+    "es_PE",
+    "es_PR",
+    "es_UY",
+    "es_VE",
+    "et",
+    "eu",
+    "fa_AF",
+    "fa_IR",
+    "fi",
+    "fo",
+    "fr_BE",
+    "fr_CA",
+    "fr_FR",
+    "fur",
+    "fy",
+    "gd",
+    "gl_ES",
+    "gu",
+    "haz",
+    "he_IL",
+    "hi_IN",
+    "hr",
+    "hsb",
+    "hu_HU",
+    "hy",
+    "id_ID",
+    "is_IS",
+    "it_IT",
+    "ja",
+    "jv_ID",
+    "ka_GE",
+    "kab",
+    "kir",
+    "kk",
+    "km",
+    "kmr",
+    "kn",
+    "ko_KR",
+    "lo",
+    "lt_LT",
+    "lv",
+    "mk_MK",
+    "ml_IN",
+    "mn",
+    "mr",
+    "ms_MY",
+    "my_MM",
+    "nb_NO",
+    "ne_NP",
+    "nl_BE",
+    "nl_NL",
+    "nl_NL_formal",
+    "nn_NO",
+    "oci",
+    "pa_IN",
+    "pcm",
+    "pl_PL",
+    "ps",
+    "pt_AO",
+    "pt_BR",
+    "pt_PT",
+    "pt_PT_ao90",
+    "rhg",
+    "ro_RO",
+    "ru_RU",
+    "sah",
+    "si_LK",
+    "sk_SK",
+    "skr",
+    "sl_SI",
+    "snd",
+    "sq",
+    "sr_RS",
+    "sv_SE",
+    "sw",
+    "szl",
+    "ta_IN",
+    "ta_LK",
+    "tah",
+    "te",
+    "th",
+    "tl",
+    "tr_TR",
+    "tt_RU",
+    "ug_CN",
+    "uk",
+    "ur",
+    "uz_UZ",
+    "vi",
+    "yor",
+    "zh_CN",
+    "zh_HK",
+    "zh_TW"
+  ],
+  "missing": [
+    "arab.svg",
+    "arg.svg",
+    "bcc.svg",
+    "dsb.svg",
+    "es-ct.svg",
+    "es-ga.svg",
+    "es-pv.svg",
+    "fy.svg",
+    "hsb.svg",
+    "kir.svg",
+    "kmr.svg",
+    "pcm.svg",
+    "rhg.svg",
+    "snd.svg",
+    "sw.svg",
+    "yor.svg"
+  ],
+  "files": {
+    "af.svg": {
+      "sha256": "df9e4177d2cab1874a2e3323ca5aea20274ca5ed698a3452a3c797d97f9eeb71",
+      "ratio": 1.5
+    },
+    "al.svg": {
+      "sha256": "9e00bfa393c4bd5f04b118b981692d998f3c5c4b817f309e03a35b9b4bb4b9ad",
+      "ratio": 1.4
+    },
+    "am.svg": {
+      "sha256": "b52bf90a8165cecd27e6cacfab8a52934566e090aa33d17b0c418bf385d3d1b8",
+      "ratio": 2.0
+    },
+    "ao.svg": {
+      "sha256": "4c303bdcb88aaafcbe5fa5f5cee4e72d6f6f5ba338763f528d74efb8c8e8318c",
+      "ratio": 1.5
+    },
+    "ar.svg": {
+      "sha256": "ecdd45e5a779592f59b4f833b20bc2c5979d480edf70ff3ed4d941b36866a7f9",
+      "ratio": 1.6
+    },
+    "at.svg": {
+      "sha256": "28306a3d65e26dd0720063b4825ffdf3d86c306360a77351b78caacc09401d96",
+      "ratio": 1.5
+    },
+    "au.svg": {
+      "sha256": "bd6f1a9373e02ac0f0ae46622e60e752b408a2183d7ea40dd575f901e869aed5",
+      "ratio": 2.0
+    },
+    "az.svg": {
+      "sha256": "1a04b7f55b879b568a82b419dad78b7943d60788370f85731a82bbe772e5f3f2",
+      "ratio": 2.0
+    },
+    "ba.svg": {
+      "sha256": "1c097dff94ee5da3f2ec073c2a6700bfe7d85699fd6eef6f2a690f5268e7d605",
+      "ratio": 2.0
+    },
+    "bd.svg": {
+      "sha256": "490517f9cb3673d4d47cbc6fd296f89b906a4fa27e1f0fc37ca6d7d1dfc108e0",
+      "ratio": 1.6667
+    },
+    "be.svg": {
+      "sha256": "cedd0a665a0ab17ba183e8e41694e097db4c9c1c06040ed62924ca9292f24e4e",
+      "ratio": 1.1538
+    },
+    "bg.svg": {
+      "sha256": "345bc76ab317872c76a1192949d8ca9e4f562e9fe22c808785b770fe4d4fa105",
+      "ratio": 1.6667
+    },
+    "br.svg": {
+      "sha256": "f3ec9e5b04044212720816960b6d269be2bc1cd127ccadf4cefb131036c78e6e",
+      "ratio": 1.4286
+    },
+    "bt.svg": {
+      "sha256": "a5be43aa874d0540d4e58d21ff7eb8f3f8d0d9e12bc69f8df1dfa156e8e2d79f",
+      "ratio": 1.5
+    },
+    "by.svg": {
+      "sha256": "e23393e407d5ab20cece67b85595707da0644f4f63cb57efc9ce54734cc60de3",
+      "ratio": 2.0
+    },
+    "ca.svg": {
+      "sha256": "5e20d135da10da02888954ba621c0ae58135776ab17b67c8c69d83c9dcc5b2e1",
+      "ratio": 2.0
+    },
+    "ch.svg": {
+      "sha256": "4c6adad3941f5a3188b3bcf3a64f9ab6b351c504f5b7c4d01548c74e72fa5149",
+      "ratio": 1.0
+    },
+    "cl.svg": {
+      "sha256": "bac827bc619f621335f34ebdd4ecb5c9d6fddae8a980eb108aa9e22a446c9be3",
+      "ratio": 1.5
+    },
+    "cn.svg": {
+      "sha256": "6bc6696ff46f1a326f162c12d4064d679076b81b206afc5e8e64a1126032e33b",
+      "ratio": 1.5
+    },
+    "co.svg": {
+      "sha256": "6de08e626dc2dfe251b8e2a149b6c4dea90e283f9a08edc9509fc33a4347fc73",
+      "ratio": 1.5
+    },
+    "cr.svg": {
+      "sha256": "271e538f8cee5b2a605ef121e5a7067136d96c96e78266466b8bf9e66ddbdfd9",
+      "ratio": 1.6667
+    },
+    "cz.svg": {
+      "sha256": "a71bcb7e97223bdca2ff6105c4e261e96eaed1009d6326c404abe20011ed7dad",
+      "ratio": 1.5
+    },
+    "de.svg": {
+      "sha256": "2a4fa7f09552fdb73936549ee0e77c22f16594dd1a370245ce34132e6bb483d5",
+      "ratio": 1.6667
+    },
+    "dk.svg": {
+      "sha256": "dc4827058fb343b6fa6383fb5e3471f4ab744a82d0f6ec9d895e8ce5d2a969ff",
+      "ratio": 1.3214
+    },
+    "do.svg": {
+      "sha256": "a23babc0d52bfbe677da8c910d1b72ce0425d0015e9f36c171bc9ca8dabd5f28",
+      "ratio": 1.5
+    },
+    "dz.svg": {
+      "sha256": "de1442010432e1da1a1d3b08ca33a2057052aedcb66a88541d05bc44467a5c06",
+      "ratio": 1.5
+    },
+    "ec.svg": {
+      "sha256": "f6f0389ea432698999e82ad40917c06369c569d8abec100292d5c2142271fc53",
+      "ratio": 1.5
+    },
+    "ee.svg": {
+      "sha256": "e084ea92ab4ce39bb662d479ac651be00678baaab3259863e3b82bfbab695af5",
+      "ratio": 1.5714
+    },
+    "es.svg": {
+      "sha256": "e6ce1922eba61c4ac26f70845b8c54ff8f29e33ef64aa35a150c719c07f76ef3",
+      "ratio": 1.5
+    },
+    "eu.svg": {
+      "sha256": "b7f82e5b83c675919ccd40c289dfa74eac97e04584105ff3c29039705bd94f11",
+      "ratio": 1.5
+    },
+    "fi.svg": {
+      "sha256": "2f57f5b4ec3968d3127d25c1ba8973b593df0bfa8171a12d7c9f399a038ca071",
+      "ratio": 1.6364
+    },
+    "fo.svg": {
+      "sha256": "649c6c10a5d4bdb4381a52144e156754b6ff0b72ff6a7c7fb713c6fd56925f50",
+      "ratio": 1.375
+    },
+    "fr.svg": {
+      "sha256": "7504bdf1bc9b381f89b44828e048e3d2aaa3c89e68aafbac13fe30998ad121f2",
+      "ratio": 1.5
+    },
+    "gb-sct.svg": {
+      "sha256": "4d7bcc93e461af9a7e3ec2b3e5f0856858ff591b7d01066a96a1172116a38497",
+      "ratio": 1.6667
+    },
+    "gb-wls.svg": {
+      "sha256": "cd9e84648e0d0bd9faa8b18db1a65e2604dcbffac3b056fd4b660989e5a37b17",
+      "ratio": 1.6667
+    },
+    "gb.svg": {
+      "sha256": "910e4fa63fb7a23d30d59dee2feb08da51a405eb06b38a7e12d18d9b504d13b5",
+      "ratio": 2.0
+    },
+    "ge.svg": {
+      "sha256": "f8d487ea68fb839dff8d7836d4ecbdcaa4ed7dd7ca4c6eb2bbfe6e8bb95eebf7",
+      "ratio": 1.5
+    },
+    "gr.svg": {
+      "sha256": "86cce2a11b19e83087b4ea15be2c293563f8dc90df958488174c2194e2adac07",
+      "ratio": 1.5
+    },
+    "gt.svg": {
+      "sha256": "7a143a29f70827fe5e19910902893c5edfeda2f586ab04378d1cb1cf021bddef",
+      "ratio": 1.6
+    },
+    "hk.svg": {
+      "sha256": "8a11689aeb2fd7c7f6a4e776ec2961b40dcc5bbc26c51fc2aa195771b93e7ea8",
+      "ratio": 1.5
+    },
+    "hr.svg": {
+      "sha256": "ecd619e1013f1de98ab10d4693d8d17ff1924494c099aaef02b0700636b51339",
+      "ratio": 2.0
+    },
+    "hu.svg": {
+      "sha256": "1c231bfcc2251da4ef6cd785ee4f67f602ce64a2a46c0b54539f0b8a16f3e5ab",
+      "ratio": 2.0
+    },
+    "id.svg": {
+      "sha256": "83bd1b9215c403d205eb3548fc8498e3175e56c81494ebe5b2eab442291a7420",
+      "ratio": 1.5
+    },
+    "il.svg": {
+      "sha256": "14a4df274e784e760d44219b813e1b2849b16d373b5d945fb169d27cccc47dc7",
+      "ratio": 1.375
+    },
+    "in.svg": {
+      "sha256": "ef3efcee216612ae7520cf5eb09013901d21de4a20a63aa3c9c62c1ba0f6bd90",
+      "ratio": 1.5
+    },
+    "iq.svg": {
+      "sha256": "4d41f43f997d2ee824a5583fc2fe54dfc4c3304accb16b4dc70f3468cb6d0185",
+      "ratio": 1.5
+    },
+    "ir.svg": {
+      "sha256": "0f20ddf15daaccc9aa70d4d636dfcab7d0215175b7eb009e18474ac3fe6765bb",
+      "ratio": 1.75
+    },
+    "is.svg": {
+      "sha256": "2f4de4153dd44e63cc532733fe16c36410302f00faf2a5edda2dca6c19d42107",
+      "ratio": 1.3889
+    },
+    "it.svg": {
+      "sha256": "15777a0dc5a5dd8af5d75deacec27d2d6dab190aa7295d61db601a28a71b5c6f",
+      "ratio": 1.5
+    },
+    "jp.svg": {
+      "sha256": "3ecfe5fb326152e5a1270206b34825cb6ecb71f02f5ffdbb0a905474a1c2ed0d",
+      "ratio": 1.5
+    },
+    "kh.svg": {
+      "sha256": "245858b7345eb8a9e9e3ff3ed1354ee53e7c46a71350e962ee9a3918df95bac5",
+      "ratio": 1.5625
+    },
+    "kn.svg": {
+      "sha256": "03af4c3390aaa5f2af044ab88d96a102aba4ae9bc76aed6f2654ab87deb07472",
+      "ratio": 1.5
+    },
+    "kr.svg": {
+      "sha256": "cc39b7490a894db19113b999831ebf252e1043516c31b4af0fcf4d95e11b15cd",
+      "ratio": 1.5
+    },
+    "kz.svg": {
+      "sha256": "2091001401171cb135b0683e1295a9748c9fb6658b54b716b4a7c7072258e0dd",
+      "ratio": 2.0
+    },
+    "la.svg": {
+      "sha256": "6c5ae3648ab1ab7750b913f5705cdff9f72423fbfc31fdd4d709228f55d097e4",
+      "ratio": 1.5
+    },
+    "lk.svg": {
+      "sha256": "099fd7a4517b9ea45a9fc847d903672ae9c0bfd7f74a085679661f04a76cb473",
+      "ratio": 2.0
+    },
+    "lt.svg": {
+      "sha256": "429d40e370103a47cb2fa03e143136308ce0ad387fc05acfff349d40406440a2",
+      "ratio": 1.6667
+    },
+    "lv.svg": {
+      "sha256": "442240b6d0d4290a8a5bf289beae6d52665dc71f7cb529034682c8fdcf313bb1",
+      "ratio": 2.0
+    },
+    "ma.svg": {
+      "sha256": "bde8b96d19af8ffbe3d5e861f019385b728233cb0e43a7880cf55d72416e29b6",
+      "ratio": 1.5
+    },
+    "mk.svg": {
+      "sha256": "7d69a93b4da13040879b5b387fc8b4ede87d20f0dd8647353849b7e6e5747629",
+      "ratio": 2.0
+    },
+    "mm.svg": {
+      "sha256": "8315285390cf8e8d85b44da64a274dc8a04feaa73ffbf607b8e817e4ac911251",
+      "ratio": 1.5
+    },
+    "mn.svg": {
+      "sha256": "c9a6196e563c60601b2a60c4e090565abc9ae7f549ca440681f160083c7d3609",
+      "ratio": 2.0
+    },
+    "mx.svg": {
+      "sha256": "0c57c70b48c496060fdf81230870a860011901720c0788f1e838b320c8f13f47",
+      "ratio": 1.75
+    },
+    "my.svg": {
+      "sha256": "9fa2004394439d9537440b5962f19116523f787bbb9814e242cb5f2b6d176535",
+      "ratio": 2.0
+    },
+    "nl.svg": {
+      "sha256": "0d04d9eadc49c5514881c1c3f7c465a10a37ead378bc5e61cf96fdfcb3599e54",
+      "ratio": 1.5
+    },
+    "no.svg": {
+      "sha256": "24aea913a6dee250a7d34a85ecc449169ebb51b7bca3e93e8c7d0484ee5dedb8",
+      "ratio": 1.375
+    },
+    "np.svg": {
+      "sha256": "b3b01a6806439e01f19cffdb31b1ebff916c674c7fbbce9e4be1b5559fb33bb3",
+      "ratio": 0.8203
+    },
+    "nz.svg": {
+      "sha256": "521f4614597aa9e5a292cf62aa1174645bc09ed383879169c53008ab9deb73cc",
+      "ratio": 2.0
+    },
+    "pe.svg": {
+      "sha256": "03ea831319ec33cf48d9ef1bcd2d659a983cb7a54e4d407fa8fa027a92261dc1",
+      "ratio": 1.5
+    },
+    "pf.svg": {
+      "sha256": "9cce0678437c21e9e52f197d039d5d69352fa67f6e662c9f00895376bbbf7bfb",
+      "ratio": 1.5
+    },
+    "ph.svg": {
+      "sha256": "2c3e7818142561a4fd8a1e80fb2bf741aae9540b2c5494922ac838dcf90ef55b",
+      "ratio": 2.0
+    },
+    "pk.svg": {
+      "sha256": "c7cd484b294cc4ef265cfc50fcfb75d73c8d9b10818c2cfdec84959f105c62bd",
+      "ratio": 1.5
+    },
+    "pl.svg": {
+      "sha256": "608e5ed6a0820b02ac00e5ee7457a9822b5e5c1be9cba69d17c5a3e9ca4a4377",
+      "ratio": 1.6
+    },
+    "pr.svg": {
+      "sha256": "e2f0da6566aad10630fbc6d43d33d246ed9014c5c61d6cb25f705e7d1c9cf7eb",
+      "ratio": 1.5
+    },
+    "pt.svg": {
+      "sha256": "0cee5f059ba5f2c6fbdbfdd682d955f7695239a40fa9300ba99ccbe3f144565a",
+      "ratio": 1.5
+    },
+    "ro.svg": {
+      "sha256": "ea3e3c17cfd414a403313ddc73a62a264cbc205d962214e272321566e0d78ce8",
+      "ratio": 1.5
+    },
+    "rs.svg": {
+      "sha256": "a985cc8f262e923dc1d83eeff6c495281bdb4f8ce6df38ccaa1e0f94e2cdb3c1",
+      "ratio": 1.5
+    },
+    "ru.svg": {
+      "sha256": "d3186a06e97966a28552e0134f08ffd6e30fb7325bd2d8b27c235193ed24fdf1",
+      "ratio": 1.5
+    },
+    "se.svg": {
+      "sha256": "1d7c3fc0594c8fb856d9fd0a13a752dfaf8643c8b073582909c88be24e7e416f",
+      "ratio": 1.6
+    },
+    "si.svg": {
+      "sha256": "cb5fec5ac8527646e5e4afe2896b2bf6b978555ade411edc50d512ad296d6936",
+      "ratio": 2.0
+    },
+    "sk.svg": {
+      "sha256": "7061dea3193d89e0d9b10f7fe07076af43c4a901249c7c2d8f71b1eebfc52996",
+      "ratio": 1.5
+    },
+    "th.svg": {
+      "sha256": "a8df94da01c0b439521a1615c413abd8adf7b6b666cb5571f6bf71d5dedcd6f9",
+      "ratio": 1.5
+    },
+    "tr.svg": {
+      "sha256": "03054d924491c213d26b12f6663d33481b1b4018caaa0c86e07d72846ce980d2",
+      "ratio": 1.5
+    },
+    "tw.svg": {
+      "sha256": "3756ee64b1a7902efe845ba2ded314f5e635bac2f67dfa650e03880bddd3cb18",
+      "ratio": 1.5
+    },
+    "ua.svg": {
+      "sha256": "8b72b27e5bb712f269e28182fd85175175b65ebf8fd31fbff8e255a0058c54b9",
+      "ratio": 1.5
+    },
+    "us.svg": {
+      "sha256": "6b234bd17b00d498ac8d1c645a00025817e624641289fe4faec164c52eb43f20",
+      "ratio": 1.9
+    },
+    "uy.svg": {
+      "sha256": "70a7ec0a17d0d950de791f23e550175d1265fb120dcc66ec691ad40410508717",
+      "ratio": 1.5
+    },
+    "uz.svg": {
+      "sha256": "3a28b64713f7df950e570c5f9bffe257345d8c5ddffb7a4bedd8a900fef0ada4",
+      "ratio": 2.0
+    },
+    "ve.svg": {
+      "sha256": "ec24f2dce147ca51112c7825ffa1ca6c00845ad95d0447f5c0a945cedf8cc358",
+      "ratio": 1.5
+    },
+    "vn.svg": {
+      "sha256": "893b24ea38e9187b0caf4bbb787b525487931bb7401020f70ab36018f1e64bae",
+      "ratio": 1.5
+    },
+    "za.svg": {
+      "sha256": "4d0b6e3bec69cd3387c0c7518c06074768797650581614c59f084104d96a204e",
+      "ratio": 1.5
+    }
+  }
+}

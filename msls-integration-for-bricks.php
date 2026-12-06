@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       MSLS Integration for Bricks
  * Description:       Language switcher element and translation links in the Bricks page settings, based on the Multisite Language Switcher.
- * Version:           1.0.1
+ * Version:           1.1.0
  * Requires at least: 6.5
  * Requires PHP:      8.3
  * Requires Plugins:  multisite-language-switcher
@@ -27,6 +27,7 @@
  *
  * @package msls-integration-for-bricks
  * @since   1.0.0
+ * @since   1.1.0 Loads the flag sets.
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -43,6 +44,10 @@ define( 'HEJCHRIS_MSLS_VERSION', (string) get_file_data( __FILE__, array( 'Versi
 
 require_once HEJCHRIS_MSLS_DIR . '/includes/dependencies.php';
 require_once HEJCHRIS_MSLS_DIR . '/includes/i18n.php';
+require_once HEJCHRIS_MSLS_DIR . '/includes/flag-codes.php';
+require_once HEJCHRIS_MSLS_DIR . '/includes/class-flag-sets.php';
+require_once HEJCHRIS_MSLS_DIR . '/includes/flags.php';
+require_once HEJCHRIS_MSLS_DIR . '/includes/flag-settings.php';
 require_once HEJCHRIS_MSLS_DIR . '/includes/bricks.php';
 require_once HEJCHRIS_MSLS_DIR . '/includes/page-settings.php';
 require_once HEJCHRIS_MSLS_DIR . '/includes/git-updater.php';

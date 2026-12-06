@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: MSLS Integration for Bricks 1.0.1\n"
+"Project-Id-Version: MSLS Integration for Bricks 1.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/msls-integration-for-bricks\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-04T14:12:51+00:00\n"
+"POT-Creation-Date: 2026-12-06T21:42:05+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: msls-integration-for-bricks\n"
@@ -34,193 +34,273 @@ msgstr ""
 msgid "https://christopherkurth.com/?utm_source=wordpress&utm_medium=plugin&utm_campaign=msls-integration-for-bricks"
 msgstr ""
 
-#: includes/class-language-switcher.php:72
+#: includes/class-language-switcher.php:89
 msgid "Language Switcher (MSLS)"
 msgstr ""
 
-#: includes/class-language-switcher.php:128
+#: includes/class-language-switcher.php:182
 msgid "List (ul)"
 msgstr ""
 
-#: includes/class-language-switcher.php:129
+#: includes/class-language-switcher.php:183
 msgid "Item (li)"
 msgstr ""
 
-#: includes/class-language-switcher.php:130
+#: includes/class-language-switcher.php:184
 msgid "Link (a)"
 msgstr ""
 
-#: includes/class-language-switcher.php:131
+#: includes/class-language-switcher.php:185
 msgid "Active language"
 msgstr ""
 
-#: includes/class-language-switcher.php:132
-#: includes/class-language-switcher.php:189
-msgid "Icon"
-msgstr ""
-
-#: includes/class-language-switcher.php:164
-msgid "Text"
-msgstr ""
-
-#: includes/class-language-switcher.php:167
-#: includes/class-language-switcher.php:172
-msgid "Description (MSLS)"
-msgstr ""
-
-#: includes/class-language-switcher.php:168
-msgid "Language code (DE, EN)"
-msgstr ""
-
-#: includes/class-language-switcher.php:169
-#: includes/class-language-switcher.php:180
-#: includes/class-language-switcher.php:185
-msgid "None"
-msgstr ""
-
-#: includes/class-language-switcher.php:173
-msgid "When using codes, the MSLS description should start with the code (e.g. DE → Deutsch), so the visible text and the screen reader name match."
-msgstr ""
-
-#: includes/class-language-switcher.php:177
+#: includes/class-language-switcher.php:186
+#: includes/class-language-switcher.php:232
 msgid "Flag"
 msgstr ""
 
-#: includes/class-language-switcher.php:181
-msgid "Before the text"
-msgstr ""
-
-#: includes/class-language-switcher.php:182
-msgid "After the text"
-msgstr ""
-
-#: includes/class-language-switcher.php:194
-msgid "Icon position"
-msgstr ""
-
-#: includes/class-language-switcher.php:197
-#: includes/class-language-switcher.php:203
-msgid "Left"
-msgstr ""
-
-#: includes/class-language-switcher.php:198
-msgid "Right"
-msgstr ""
-
-#: includes/class-language-switcher.php:199
-msgid "Top"
-msgstr ""
-
-#: includes/class-language-switcher.php:200
-msgid "Bottom"
-msgstr ""
-
-#: includes/class-language-switcher.php:214
-msgid "Icon alignment"
-msgstr ""
-
-#: includes/class-language-switcher.php:217
-msgid "Start"
-msgstr ""
-
-#: includes/class-language-switcher.php:218
-#: includes/class-language-switcher.php:222
-msgid "Center"
+#: includes/class-language-switcher.php:187
+#: includes/class-language-switcher.php:246
+msgid "Icon"
 msgstr ""
 
 #: includes/class-language-switcher.php:219
-msgid "End"
+msgid "Text"
 msgstr ""
 
-#: includes/class-language-switcher.php:233
-msgid "Icon gap"
+#: includes/class-language-switcher.php:222
+#: includes/class-language-switcher.php:227
+msgid "Description (MSLS)"
 msgstr ""
 
-#: includes/class-language-switcher.php:247
-msgid "Hide current language"
+#: includes/class-language-switcher.php:223
+msgid "Language code (DE, EN)"
 msgstr ""
 
-#: includes/class-language-switcher.php:249
-msgid "Hides the language of the current page, regardless of the MSLS setting \"Show link to the current language\"."
+#: includes/class-language-switcher.php:224
+#: includes/class-language-switcher.php:235
+#: includes/class-language-switcher.php:240
+msgid "None"
 msgstr ""
 
-#: includes/class-language-switcher.php:253
-msgid "Only languages with a translation"
+#: includes/class-language-switcher.php:228
+msgid "When using codes, the MSLS description should start with the code (e.g. DE → Deutsch), so the visible text and the screen reader name match."
+msgstr ""
+
+#: includes/class-language-switcher.php:236
+msgid "Before the text"
+msgstr ""
+
+#: includes/class-language-switcher.php:237
+msgid "After the text"
+msgstr ""
+
+#: includes/class-language-switcher.php:251
+msgid "Icon position"
+msgstr ""
+
+#: includes/class-language-switcher.php:254
+#: includes/class-language-switcher.php:260
+msgid "Left"
+msgstr ""
+
+#: includes/class-language-switcher.php:255
+msgid "Right"
 msgstr ""
 
 #: includes/class-language-switcher.php:256
-msgid "Shows a language only if a linked translation exists. You link categories and tags while editing the term. The builder always shows all languages."
+msgid "Top"
 msgstr ""
 
-#: includes/class-language-switcher.php:260
-msgid "Direction"
+#: includes/class-language-switcher.php:257
+msgid "Bottom"
 msgstr ""
 
-#: includes/class-language-switcher.php:263
-msgid "Horizontal"
+#: includes/class-language-switcher.php:271
+msgid "Icon alignment"
 msgstr ""
 
-#: includes/class-language-switcher.php:264
-msgid "Vertical"
+#: includes/class-language-switcher.php:274
+msgid "Start"
 msgstr ""
 
-#: includes/class-language-switcher.php:277
-msgid "Gap between languages"
+#: includes/class-language-switcher.php:275
+#: includes/class-language-switcher.php:279
+msgid "Center"
+msgstr ""
+
+#: includes/class-language-switcher.php:276
+msgid "End"
 msgstr ""
 
 #: includes/class-language-switcher.php:290
-msgid "Label for screen readers"
+msgid "Icon gap"
 msgstr ""
 
-#: includes/class-language-switcher.php:292
-msgid "empty = default text"
+#: includes/class-language-switcher.php:304
+msgid "Hide current language"
+msgstr ""
+
+#: includes/class-language-switcher.php:306
+msgid "Hides the language of the current page, regardless of the MSLS setting \"Show link to the current language\"."
 msgstr ""
 
 #: includes/class-language-switcher.php:310
-msgid "Padding"
-msgstr ""
-
-#: includes/class-language-switcher.php:311
-msgid "Margin"
-msgstr ""
-
-#: includes/class-language-switcher.php:312
-msgid "Background"
+msgid "Only languages with a translation"
 msgstr ""
 
 #: includes/class-language-switcher.php:313
+msgid "Shows a language only if a linked translation exists. You link categories and tags while editing the term. The builder always shows all languages."
+msgstr ""
+
+#: includes/class-language-switcher.php:317
+msgid "Direction"
+msgstr ""
+
+#: includes/class-language-switcher.php:320
+msgid "Horizontal"
+msgstr ""
+
+#: includes/class-language-switcher.php:321
+msgid "Vertical"
+msgstr ""
+
+#: includes/class-language-switcher.php:334
+msgid "Gap between languages"
+msgstr ""
+
+#: includes/class-language-switcher.php:347
+msgid "Label for screen readers"
+msgstr ""
+
+#: includes/class-language-switcher.php:349
+msgid "empty = default text"
+msgstr ""
+
+#: includes/class-language-switcher.php:365
+#: includes/class-language-switcher.php:383
+#: includes/class-language-switcher.php:418
+#: includes/class-language-switcher.php:423
+msgid "Global default"
+msgstr ""
+
+#: includes/class-language-switcher.php:380
+#: includes/flag-settings.php:43
+msgid "Flag set"
+msgstr ""
+
+#. translators: %s: Current value.
+#: includes/class-language-switcher.php:387
+#: includes/class-language-switcher.php:427
+#, php-format
+msgid "Global default currently: %s"
+msgstr ""
+
+#: includes/class-language-switcher.php:395
+msgid "Shape"
+msgstr ""
+
+#: includes/class-language-switcher.php:398
+#: includes/class-language-switcher.php:403
+msgid "Square"
+msgstr ""
+
+#: includes/class-language-switcher.php:399
+msgid "Rounded"
+msgstr ""
+
+#: includes/class-language-switcher.php:400
+msgid "Circle"
+msgstr ""
+
+#: includes/class-language-switcher.php:404
+msgid "Circle needs a set with square flags (Flag Icons 1:1). With other sets, the flags are rounded instead."
+msgstr ""
+
+#: includes/class-language-switcher.php:409
+#: includes/class-language-switcher.php:476
 msgid "Border"
 msgstr ""
 
-#: includes/class-language-switcher.php:314
+#: includes/class-language-switcher.php:415
+msgid "Adjust in dark mode"
+msgstr ""
+
+#: includes/class-language-switcher.php:419
+#: includes/class-language-switcher.php:428
+msgid "On"
+msgstr ""
+
+#: includes/class-language-switcher.php:420
+#: includes/class-language-switcher.php:428
+msgid "Off"
+msgstr ""
+
+#: includes/class-language-switcher.php:435
+msgid "Brightness"
+msgstr ""
+
+#: includes/class-language-switcher.php:436
+msgid "Contrast"
+msgstr ""
+
+#: includes/class-language-switcher.php:473
+msgid "Padding"
+msgstr ""
+
+#: includes/class-language-switcher.php:474
+msgid "Margin"
+msgstr ""
+
+#: includes/class-language-switcher.php:475
+msgid "Background"
+msgstr ""
+
+#: includes/class-language-switcher.php:477
 msgid "Box shadow"
 msgstr ""
 
-#: includes/class-language-switcher.php:315
+#: includes/class-language-switcher.php:478
 msgid "Typography"
 msgstr ""
 
-#: includes/class-language-switcher.php:345
+#: includes/class-language-switcher.php:506
+msgid "Height"
+msgstr ""
+
+#: includes/class-language-switcher.php:506
+msgid "SVG flags: the width follows from the proportions of the flag."
+msgstr ""
+
+#: includes/class-language-switcher.php:507
+msgid "Width"
+msgstr ""
+
+#: includes/class-language-switcher.php:507
+msgid "SVG flags: only used if no height is set."
+msgstr ""
+
+#: includes/class-language-switcher.php:536
 msgid "Icon size"
 msgstr ""
 
-#: includes/class-language-switcher.php:368
+#: includes/class-language-switcher.php:559
 msgid "Icon color"
 msgstr ""
 
-#: includes/class-language-switcher.php:424
+#: includes/class-language-switcher.php:615
 msgid "Multisite Language Switcher is not active."
 msgstr ""
 
-#: includes/class-language-switcher.php:429
+#: includes/class-language-switcher.php:620
 msgid "No languages are set up in MSLS."
 msgstr ""
 
-#: includes/class-language-switcher.php:444
+#: includes/class-language-switcher.php:635
 msgid "No language to show (current language hidden)."
 msgstr ""
 
-#: includes/class-language-switcher.php:452
+#: includes/class-language-switcher.php:643
 msgid "Choose language"
 msgstr ""
 
@@ -252,6 +332,86 @@ msgstr ""
 #: includes/dependencies.php:119
 #, php-format
 msgid "%s is inactive on this site."
+msgstr ""
+
+#: includes/flag-settings.php:32
+msgid "Flags in Bricks"
+msgstr ""
+
+#: includes/flag-settings.php:51
+msgid "Dark mode"
+msgstr ""
+
+#: includes/flag-settings.php:122
+msgid "This site is excluded in MSLS and always uses the MSLS flags."
+msgstr ""
+
+#: includes/flag-settings.php:130
+msgid "Default for the element \"Language Switcher (MSLS)\". Every element can override it."
+msgstr ""
+
+#. translators: %d: Number of sites.
+#: includes/flag-settings.php:136
+#, php-format
+msgid "Applies to all sites without a reference user (%d site)."
+msgid_plural "Applies to all sites without a reference user (%d sites)."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: Name of the reference user. 2: Number of sites.
+#: includes/flag-settings.php:147
+#, php-format
+msgid "Applies to all sites with reference user %1$s (%2$d site)."
+msgid_plural "Applies to all sites with reference user %1$s (%2$d sites)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/flag-settings.php:157
+msgid "Only network administrators can change these settings."
+msgstr ""
+
+#: includes/flag-settings.php:165
+msgid "The filter hejchris_msls_flag_default is in use and can override these settings."
+msgstr ""
+
+#: includes/flag-settings.php:199
+msgid "Adjust SVG flags in dark mode (slightly darker, more contrast)"
+msgstr ""
+
+#: includes/flag-settings.php:231
+msgid "The flag settings were not saved: the reference user or the flag sets have changed. Please try again."
+msgstr ""
+
+#: includes/flags.php:63
+msgid "MSLS flags"
+msgstr ""
+
+#: includes/flags.php:64
+msgid "MSLS flags · PNG · default"
+msgstr ""
+
+#: includes/flags.php:68
+msgid "Flag Icons 4:3"
+msgstr ""
+
+#: includes/flags.php:69
+msgid "Flag Icons · 4:3 · MIT"
+msgstr ""
+
+#: includes/flags.php:76
+msgid "Flag Icons 1:1"
+msgstr ""
+
+#: includes/flags.php:77
+msgid "Flag Icons · 1:1 · MIT"
+msgstr ""
+
+#: includes/flags.php:85
+msgid "Country Flags"
+msgstr ""
+
+#: includes/flags.php:86
+msgid "Country Flags · original proportions · public domain"
 msgstr ""
 
 #. translators: %d: Post ID.

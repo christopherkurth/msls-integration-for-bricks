@@ -4,6 +4,20 @@ All notable changes to MSLS Integration for Bricks.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] – 2026-12-06
+
+Tested with: WordPress 7.1.5 · MSLS 3.1.0 · Bricks 2.5-rc · PHP 8.4
+
+### Added
+
+- Flag sets for the element "Language Switcher (MSLS)" as an alternative to the MSLS flags: Flag Icons 4:3, Flag Icons 1:1 and Country Flags (SVG). MSLS stays the default and the fallback for missing flags
+- Section "Flags in Bricks" on the MSLS settings page: default set and dark mode adjustment for all sites with the same MSLS reference user, editable by network administrators
+- Element settings: flag set, shape (square, rounded, circle), border, dark mode adjustment with brightness and contrast
+- Style group "Flag" with height and width
+- Regional flags for Catalan, Basque, Galician, Welsh and Scottish Gaelic if the set has them
+- Filters `hejchris_msls_flag_sets`, `hejchris_msls_flag_default` and `hejchris_msls_flag_code`
+- Third-party assets with license and checksums: Flag Icons v7.6.0 (MIT) and Country Flags c09927e63705 (public domain according to its README)
+
 ## [1.0.1] – 2026-12-04
 
 Tested with: WordPress 7.1.5 · MSLS 3.1.0 · Bricks 2.5-rc · PHP 8.4

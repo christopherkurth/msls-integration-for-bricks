@@ -6,9 +6,12 @@
  *
  * @package msls-integration-for-bricks
  * @since   1.0.0
+ * @since   1.1.0 Flag sets, flag size, shape, border and dark mode adjustment.
  */
 
 namespace HejChris\HejBricks\Msls\Elements;
+
+use HejChris\HejBricks\Msls\Flag_Sets;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -62,6 +65,20 @@ class Language_Switcher extends \Bricks\Element {
 	private const FLAGS = array( 'none', 'before', 'after' );
 
 	/**
+	 * Allowed values for "flag_shape".
+	 *
+	 * @var array<int, string>
+	 */
+	private const SHAPES = array( 'square', 'rounded', 'circle' );
+
+	/**
+	 * Value of the height attribute of SVG flags. The CSS sets the real size.
+	 *
+	 * @var int
+	 */
+	private const FLAG_HEIGHT = 16;
+
+	/**
 	 * Name of the element in the builder.
 	 *
 	 * @since 1.0.0
@@ -100,13 +117,49 @@ class Language_Switcher extends \Bricks\Element {
 	}
 
 	/**
+	 * Checks whether the settings of an element lead to SVG flags.
+	 *
+	 * @since 1.1.0
+	 *
+	 * @param array<string, mixed> $settings Settings of the element.
+	 * @return bool
+	 */
+	public static function uses_svg_flags( array $settings ): bool {
+		return in_array( $settings['flag'] ?? 'none', array( 'before', 'after' ), true )
+			&& Flag_Sets::has_files( hejchris_msls_resolve_flag_set( (string) ( $settings['flag_set'] ?? '' ) ) );
+	}
+
+	/**
+	 * Loads the CSS of the SVG flags.
+	 *
+	 * @since 1.1.0
+	 *
+	 * @return void
+	 */
+	public static function enqueue_flag_css(): void {
+		$url = hejchris_msls_url( 'assets/css/flags.css' );
+
+		if ( '' !== $url ) {
+			wp_enqueue_style( 'hejchris-msls-flags', $url, array( 'bricks-frontend' ), (string) filemtime( HEJCHRIS_MSLS_DIR . '/assets/css/flags.css' ) );
+		}
+	}
+
+	/**
 	 * Fallback: loads the base CSS if wp_enqueue_scripts did not load it.
 	 *
+	 * Also loads the CSS of the SVG flags: always in the builder canvas (the set
+	 * can change there), otherwise only if the element uses them.
+	 *
 	 * @since 1.0.0
+	 * @since 1.1.0 Loads the CSS of the SVG flags.
 	 *
 	 * @return void
 	 */
 	public function enqueue_scripts() {
+		if ( bricks_is_builder_iframe() || self::uses_svg_flags( (array) $this->settings ) ) {
+			self::enqueue_flag_css();
+		}
+
 		if ( wp_style_is( 'hejchris-msls-language-switcher', 'enqueued' ) ) {
 			return;
 		}
@@ -120,6 +173,7 @@ class Language_Switcher extends \Bricks\Element {
 	 * Control groups in the style tab.
 	 *
 	 * @since 1.0.0
+	 * @since 1.1.0 Group for the flag.
 	 *
 	 * @return void
 	 */
@@ -129,6 +183,7 @@ class Language_Switcher extends \Bricks\Element {
 			'item'   => esc_html__( 'Item (li)', 'msls-integration-for-bricks' ),
 			'link'   => esc_html__( 'Link (a)', 'msls-integration-for-bricks' ),
 			'active' => esc_html__( 'Active language', 'msls-integration-for-bricks' ),
+			'flag'   => esc_html__( 'Flag', 'msls-integration-for-bricks' ),
 			'icon'   => esc_html__( 'Icon', 'msls-integration-for-bricks' ),
 		);
 
@@ -184,6 +239,8 @@ class Language_Switcher extends \Bricks\Element {
 			'inline'      => true,
 			'placeholder' => esc_html__( 'None', 'msls-integration-for-bricks' ),
 		);
+
+		$this->set_flag_controls();
 
 		$this->controls['icon'] = array(
 			'label' => esc_html__( 'Icon', 'msls-integration-for-bricks' ),
@@ -294,9 +351,115 @@ class Language_Switcher extends \Bricks\Element {
 	}
 
 	/**
+	 * Controls for flag set, shape, border and dark mode in the content tab.
+	 *
+	 * Everything except the set is only visible if the set has SVG files. For the
+	 * global default, this depends on the default when the builder loads.
+	 *
+	 * @since 1.1.0
+	 *
+	 * @return void
+	 */
+	private function set_flag_controls(): void {
+		$default = hejchris_msls_flag_default();
+		$options = array( 'global' => esc_html__( 'Global default', 'msls-integration-for-bricks' ) );
+		$svg     = Flag_Sets::has_files( $default['set'] ) ? array( '', 'global' ) : array();
+
+		foreach ( Flag_Sets::all() as $key => $set ) {
+			$options[ $key ] = esc_html( '' !== $set['description'] ? $set['description'] : $set['label'] );
+
+			if ( Flag_Sets::has_files( $key ) ) {
+				$svg[] = $key;
+			}
+		}
+
+		$has_flag = array( 'flag', '=', array( 'before', 'after' ) );
+		$has_svg  = array( $has_flag, array( 'flag_set', '=', $svg ) );
+
+		$this->controls['flag_set'] = array(
+			'label'       => esc_html__( 'Flag set', 'msls-integration-for-bricks' ),
+			'type'        => 'select',
+			'options'     => $options,
+			'placeholder' => esc_html__( 'Global default', 'msls-integration-for-bricks' ),
+			'description' => esc_html(
+				sprintf(
+					/* translators: %s: Current value. */
+					__( 'Global default currently: %s', 'msls-integration-for-bricks' ),
+					Flag_Sets::get( $default['set'] )['label'] ?? $default['set']
+				)
+			),
+			'required'    => $has_flag,
+		);
+
+		$this->controls['flag_shape'] = array(
+			'label'       => esc_html__( 'Shape', 'msls-integration-for-bricks' ),
+			'type'        => 'select',
+			'options'     => array(
+				'square'  => esc_html__( 'Square', 'msls-integration-for-bricks' ),
+				'rounded' => esc_html__( 'Rounded', 'msls-integration-for-bricks' ),
+				'circle'  => esc_html__( 'Circle', 'msls-integration-for-bricks' ),
+			),
+			'inline'      => true,
+			'placeholder' => esc_html__( 'Square', 'msls-integration-for-bricks' ),
+			'description' => esc_html__( 'Circle needs a set with square flags (Flag Icons 1:1). With other sets, the flags are rounded instead.', 'msls-integration-for-bricks' ),
+			'required'    => $has_svg,
+		);
+
+		$this->controls['flag_border'] = array(
+			'label'    => esc_html__( 'Border', 'msls-integration-for-bricks' ),
+			'type'     => 'checkbox',
+			'required' => $has_svg,
+		);
+
+		$this->controls['flag_dark_mode'] = array(
+			'label'       => esc_html__( 'Adjust in dark mode', 'msls-integration-for-bricks' ),
+			'type'        => 'select',
+			'options'     => array(
+				'global' => esc_html__( 'Global default', 'msls-integration-for-bricks' ),
+				'on'     => esc_html__( 'On', 'msls-integration-for-bricks' ),
+				'off'    => esc_html__( 'Off', 'msls-integration-for-bricks' ),
+			),
+			'inline'      => true,
+			'placeholder' => esc_html__( 'Global default', 'msls-integration-for-bricks' ),
+			'description' => esc_html(
+				sprintf(
+					/* translators: %s: Current value. */
+					__( 'Global default currently: %s', 'msls-integration-for-bricks' ),
+					$default['dark_mode'] ? __( 'On', 'msls-integration-for-bricks' ) : __( 'Off', 'msls-integration-for-bricks' )
+				)
+			),
+			'required'    => $has_svg,
+		);
+
+		$filters = array(
+			'brightness' => array( esc_html__( 'Brightness', 'msls-integration-for-bricks' ), '0.92' ),
+			'contrast'   => array( esc_html__( 'Contrast', 'msls-integration-for-bricks' ), '1.05' ),
+		);
+
+		foreach ( $filters as $filter => list( $label, $placeholder ) ) {
+			$this->controls[ 'flag_dark_' . $filter ] = array(
+				'label'       => $label,
+				'type'        => 'number',
+				'min'         => 0,
+				'max'         => 2,
+				'step'        => 0.01,
+				'placeholder' => $placeholder,
+				'required'    => array_merge( $has_svg, array( array( 'flag_dark_mode', '=', $default['dark_mode'] ? array( '', 'global', 'on' ) : array( 'on' ) ) ) ),
+				'css'         => array(
+					array(
+						'property' => '--hejchris-msls-flag-dark-' . $filter,
+						'selector' => '',
+					),
+				),
+			);
+		}
+	}
+
+	/**
 	 * Controls in the style tab, each group applied to one sub-element.
 	 *
 	 * @since 1.0.0
+	 * @since 1.1.0 Height and width of the flag.
 	 *
 	 * @return void
 	 */
@@ -337,6 +500,34 @@ class Language_Switcher extends \Bricks\Element {
 		$this->style_control( 'active_background', 'active', $background, 'background', 'background', $active, $active . ' ' . $link );
 		$this->style_control( 'active_border', 'active', $border, 'border', 'border', $active );
 		$this->style_control( 'active_typography', 'active', $typography, 'typography', 'font', $active . ' ' . $link );
+
+		// Flag: variables for SVG flags (see flags.css), direct values for the PNG flags of MSLS.
+		$sizes = array(
+			'height' => array( esc_html__( 'Height', 'msls-integration-for-bricks' ), esc_html__( 'SVG flags: the width follows from the proportions of the flag.', 'msls-integration-for-bricks' ) ),
+			'width'  => array( esc_html__( 'Width', 'msls-integration-for-bricks' ), esc_html__( 'SVG flags: only used if no height is set.', 'msls-integration-for-bricks' ) ),
+		);
+
+		foreach ( $sizes as $size => list( $label, $description ) ) {
+			$this->controls[ 'flag_' . $size ] = array(
+				'tab'         => 'style',
+				'group'       => 'flag',
+				'label'       => $label,
+				'type'        => 'number',
+				'units'       => true,
+				'description' => $description,
+				'required'    => array( 'flag', '=', array( 'before', 'after' ) ),
+				'css'         => array(
+					array(
+						'property' => '--hejchris-msls-flag-' . $size,
+						'selector' => '',
+					),
+					array(
+						'property' => $size,
+						'selector' => '.hejchris-msls-language-switcher__flag:not(.hejchris-msls-language-switcher__flag--svg)',
+					),
+				),
+			);
+		}
 
 		// Icon.
 		$this->controls['icon_size'] = array(
@@ -468,8 +659,13 @@ class Language_Switcher extends \Bricks\Element {
 
 		echo '<ul class="hejchris-msls-language-switcher__list">';
 
+		$set     = hejchris_msls_resolve_flag_set( (string) ( $settings['flag_set'] ?? '' ) );
+		$classes = $this->flag_classes( $set );
+
 		foreach ( $languages as $language ) {
-			$this->render_item( $language, $display['text'], $display['flag'] );
+			$image = 'none' === $display['flag'] ? '' : $this->flag_image( $language, $set, $classes );
+
+			$this->render_item( $language, $display['text'], $display['flag'], $image );
 		}
 
 		echo '</ul></div></nav>';
@@ -508,6 +704,71 @@ class Language_Switcher extends \Bricks\Element {
 	}
 
 	/**
+	 * Returns the classes of the SVG flags: shape, border and dark mode adjustment.
+	 *
+	 * @since 1.1.0
+	 *
+	 * @param string $set Key of the resolved flag set.
+	 * @return string
+	 */
+	private function flag_classes( string $set ): string {
+		$block = 'hejchris-msls-language-switcher__flag';
+		$shape = (string) ( $this->settings['flag_shape'] ?? 'square' );
+		$dark  = (string) ( $this->settings['flag_dark_mode'] ?? 'global' );
+
+		if ( ! in_array( $shape, self::SHAPES, true ) ) {
+			$shape = 'square';
+		}
+
+		// A circle would turn flags that are not square into an ellipse.
+		if ( 'circle' === $shape && empty( Flag_Sets::get( $set )['supports_circle'] ) ) {
+			$shape = 'rounded';
+		}
+
+		$classes = array( $block, $block . '--svg', $block . '--' . $shape );
+
+		if ( ! empty( $this->settings['flag_border'] ) ) {
+			$classes[] = $block . '--border';
+		}
+
+		if ( 'on' === $dark || ( 'off' !== $dark && hejchris_msls_flag_default()['dark_mode'] ) ) {
+			$classes[] = $block . '--dark';
+		}
+
+		return implode( ' ', $classes );
+	}
+
+	/**
+	 * Returns the image of a flag.
+	 *
+	 * Sets without files and flags missing in a set use the MSLS flag, with the
+	 * same markup as without flag sets.
+	 *
+	 * @since 1.1.0
+	 *
+	 * @param array{locale: string, flag: string} $language Language from get_languages().
+	 * @param string                              $set      Key of the resolved flag set.
+	 * @param string                              $classes  Classes for SVG flags.
+	 * @return string Escaped HTML.
+	 */
+	private function flag_image( array $language, string $set, string $classes ): string {
+		$flag = hejchris_msls_resolve_flag( $language['locale'], $set, $language['flag'] );
+
+		if ( null === $flag ) {
+			return '<img class="hejchris-msls-language-switcher__flag" src="' . esc_url( $language['flag'] ) . '" alt="">';
+		}
+
+		return sprintf(
+			'<img class="%1$s" src="%2$s" alt="" width="%3$d" height="%4$d" decoding="async" style="%5$s">',
+			esc_attr( $classes ),
+			esc_url( $flag['url'] ),
+			max( 1, (int) round( self::FLAG_HEIGHT * $flag['ratio'] ) ),
+			self::FLAG_HEIGHT,
+			esc_attr( '--hejchris-msls-flag-ratio:' . round( $flag['ratio'], 4 ) )
+		);
+	}
+
+	/**
 	 * Collects the languages to show from the MSLS blog collection.
 	 *
 	 * Builder: all configured languages, linked to the home page of the site.
@@ -520,7 +781,7 @@ class Language_Switcher extends \Bricks\Element {
 	 * @param bool $builder         Rendering in the builder.
 	 * @param bool $hide_current    Leave out the current language.
 	 * @param bool $only_translated Only languages with a translation (frontend only).
-	 * @return array<int, array{url: string, alpha2: string, description: string, code: string, flag: string, active: bool}>
+	 * @return array<int, array{url: string, locale: string, alpha2: string, description: string, code: string, flag: string, active: bool}>
 	 */
 	private function get_languages( bool $builder, bool $hide_current, bool $only_translated ): array {
 		$collection = msls_blog_collection();
@@ -554,6 +815,7 @@ class Language_Switcher extends \Bricks\Element {
 
 			$languages[] = array(
 				'url'         => $url,
+				'locale'      => $locale,
 				'alpha2'      => $alpha2,
 				'description' => (string) $blog->get_description(),
 				'code'        => strtoupper( $alpha2 ),
@@ -569,20 +831,20 @@ class Language_Switcher extends \Bricks\Element {
 	 * Outputs a list item with a link.
 	 *
 	 * @since 1.0.0
+	 * @since 1.1.0 The flag image is passed in.
 	 *
-	 * @param array{url: string, alpha2: string, description: string, code: string, flag: string, active: bool} $language Language from get_languages().
-	 * @param string                                                                                            $text     description, code or none.
-	 * @param string                                                                                            $flag     none, before or after.
+	 * @param array{url: string, locale: string, alpha2: string, description: string, code: string, flag: string, active: bool} $language Language from get_languages().
+	 * @param string                                                                                                            $text     description, code or none.
+	 * @param string                                                                                                            $flag     none, before or after.
+	 * @param string                                                                                                            $image    Escaped HTML from flag_image(), empty without a flag.
 	 * @return void
 	 */
-	private function render_item( array $language, string $text, string $flag ): void {
+	private function render_item( array $language, string $text, string $flag, string $image ): void {
 		$label = match ( $text ) {
 			'code'  => $language['code'],
 			'none'  => '',
 			default => $language['description'],
 		};
-
-		$image = 'none' === $flag ? '' : '<img class="hejchris-msls-language-switcher__flag" src="' . esc_url( $language['flag'] ) . '" alt="">';
 
 		$parts = array();
 		if ( 'before' === $flag ) {

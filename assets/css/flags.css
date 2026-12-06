@@ -1,0 +1,49 @@
+/*
+ * SVG flags of the language switcher.
+ *
+ * Not in a cascade layer and with the specificity of a single type selector:
+ * beats the Bricks rule for img with and without the Bricks layers, while
+ * every class (e.g. a global class) overrides it.
+ *
+ * Variables: --hejchris-msls-flag-height, -width, -radius, -border-color,
+ * -border-color-dark, -dark-brightness, -dark-contrast.
+ * --hejchris-msls-flag-ratio is set on every image (width / height).
+ */
+
+/*
+ * The height wins; a width alone is converted with the ratio. Default: 1em high.
+ * aspect-ratio: the width and height attributes are rounded.
+ */
+img:where(.hejchris-msls-language-switcher__flag--svg) {
+	aspect-ratio: var(--hejchris-msls-flag-ratio);
+	width: auto;
+	height: var(--hejchris-msls-flag-height, calc(var(--hejchris-msls-flag-width, calc(1em * var(--hejchris-msls-flag-ratio))) / var(--hejchris-msls-flag-ratio)));
+}
+
+img:where(.hejchris-msls-language-switcher__flag--rounded) {
+	border-radius: var(--hejchris-msls-flag-radius, 0.15em);
+}
+
+img:where(.hejchris-msls-language-switcher__flag--circle) {
+	border-radius: 50%;
+}
+
+/* Inner outline instead of a border: the size of the flag does not change. */
+img:where(.hejchris-msls-language-switcher__flag--border) {
+	outline: 1px solid var(--hejchris-msls-flag-border-color, var(--color-border, rgb(0 0 0 / 20%)));
+	outline-offset: -1px;
+}
+
+/* Bricks sets data-brx-theme on the html element (light or dark). */
+:where(:root[data-brx-theme="dark"]) img:where(.hejchris-msls-language-switcher__flag--dark) {
+	filter: brightness(var(--hejchris-msls-flag-dark-brightness, 0.92)) contrast(var(--hejchris-msls-flag-dark-contrast, 1.05));
+	outline-color: var(--hejchris-msls-flag-border-color-dark, var(--color-border, rgb(255 255 255 / 30%)));
+}
+
+/* Without the attribute, the system setting decides. */
+@media (prefers-color-scheme: dark) {
+	:where(:root:not([data-brx-theme])) img:where(.hejchris-msls-language-switcher__flag--dark) {
+		filter: brightness(var(--hejchris-msls-flag-dark-brightness, 0.92)) contrast(var(--hejchris-msls-flag-dark-contrast, 1.05));
+		outline-color: var(--hejchris-msls-flag-border-color-dark, var(--color-border, rgb(255 255 255 / 30%)));
+	}
+}

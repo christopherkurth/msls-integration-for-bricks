@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: MSLS Integration for Bricks\n"
-"PO-Revision-Date: 2026-12-04 00:00+0000\n"
+"PO-Revision-Date: 2026-12-06 00:00+0000\n"
 "Last-Translator: Christopher Kurth\n"
 "Language-Team: German\n"
 "Language: de_DE\n"
@@ -227,3 +227,115 @@ msgstr "Multisite Language Switcher %1$s oder neuer wird benötigt, installiert 
 #, php-format
 msgid "%s is inactive on this site."
 msgstr "%s ist auf dieser Site inaktiv."
+
+msgid "MSLS flags"
+msgstr "MSLS-Flaggen"
+
+msgid "MSLS flags · PNG · default"
+msgstr "MSLS-Flaggen · PNG · Standard"
+
+msgid "Flag Icons 4:3"
+msgstr "Flag Icons 4:3"
+
+msgid "Flag Icons · 4:3 · MIT"
+msgstr "Flag Icons · 4:3 · MIT"
+
+msgid "Flag Icons 1:1"
+msgstr "Flag Icons 1:1"
+
+msgid "Flag Icons · 1:1 · MIT"
+msgstr "Flag Icons · 1:1 · MIT"
+
+msgid "Country Flags"
+msgstr "Country Flags"
+
+msgid "Country Flags · original proportions · public domain"
+msgstr "Country Flags · Originalproportionen · gemeinfrei"
+
+msgid "Flags in Bricks"
+msgstr "Flaggen in Bricks"
+
+msgid "Flag set"
+msgstr "Flaggen-Set"
+
+msgid "Dark mode"
+msgstr "Dark Mode"
+
+msgid "This site is excluded in MSLS and always uses the MSLS flags."
+msgstr "Diese Site ist in MSLS ausgeschlossen und verwendet immer die MSLS-Flaggen."
+
+msgid "Default for the element \"Language Switcher (MSLS)\". Every element can override it."
+msgstr "Standard für das Element „Sprachauswahl MSLS“. Du kannst ihn in jedem Element überschreiben."
+
+msgid "Only network administrators can change these settings."
+msgstr "Nur Netzwerk-Administratoren können diese Einstellungen ändern."
+
+msgid "The filter hejchris_msls_flag_default is in use and can override these settings."
+msgstr "Der Filter hejchris_msls_flag_default ist aktiv und kann diese Einstellungen überschreiben."
+
+msgid "Adjust SVG flags in dark mode (slightly darker, more contrast)"
+msgstr "SVG-Flaggen im Dark Mode anpassen (etwas dunkler, mehr Kontrast)"
+
+msgid "The flag settings were not saved: the reference user or the flag sets have changed. Please try again."
+msgstr "Die Flaggen-Einstellungen wurden nicht gespeichert: Der Referenzbenutzer oder die Flaggen-Sets haben sich geändert. Bitte versuche es noch einmal."
+
+msgid "Global default"
+msgstr "Globaler Standard"
+
+#, php-format
+msgid "Global default currently: %s"
+msgstr "Globaler Standard aktuell: %s"
+
+msgid "Shape"
+msgstr "Form"
+
+msgid "Square"
+msgstr "Eckig"
+
+msgid "Rounded"
+msgstr "Abgerundet"
+
+msgid "Circle"
+msgstr "Rund"
+
+msgid "Circle needs a set with square flags (Flag Icons 1:1). With other sets, the flags are rounded instead."
+msgstr "„Rund“ braucht ein Set mit quadratischen Flaggen (Flag Icons 1:1). Bei anderen Sets werden die Flaggen stattdessen abgerundet."
+
+msgid "Adjust in dark mode"
+msgstr "Im Dark Mode anpassen"
+
+msgid "On"
+msgstr "An"
+
+msgid "Off"
+msgstr "Aus"
+
+msgid "Brightness"
+msgstr "Helligkeit"
+
+msgid "Contrast"
+msgstr "Kontrast"
+
+msgid "Height"
+msgstr "Höhe"
+
+msgid "Width"
+msgstr "Breite"
+
+msgid "SVG flags: the width follows from the proportions of the flag."
+msgstr "SVG-Flaggen: Die Breite ergibt sich aus den Proportionen der Flagge."
+
+msgid "SVG flags: only used if no height is set."
+msgstr "SVG-Flaggen: wirkt nur, wenn keine Höhe gesetzt ist."
+
+#, php-format
+msgid "Applies to all sites without a reference user (%d site)."
+msgid_plural "Applies to all sites without a reference user (%d sites)."
+msgstr[0] "Gilt für alle Sites ohne Referenzbenutzer (%d Site)."
+msgstr[1] "Gilt für alle Sites ohne Referenzbenutzer (%d Sites)."
+
+#, php-format
+msgid "Applies to all sites with reference user %1$s (%2$d site)."
+msgid_plural "Applies to all sites with reference user %1$s (%2$d sites)."
+msgstr[0] "Gilt für alle Sites mit dem Referenzbenutzer %1$s (%2$d Site)."
+msgstr[1] "Gilt für alle Sites mit dem Referenzbenutzer %1$s (%2$d Sites)."

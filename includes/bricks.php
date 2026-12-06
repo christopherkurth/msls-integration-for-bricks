@@ -7,6 +7,7 @@
  *
  * @package msls-integration-for-bricks
  * @since   1.0.0
+ * @since   1.1.0 Loads the CSS of the SVG flags where needed.
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -75,3 +76,38 @@ function hejchris_msls_enqueue_base_css(): void {
 	wp_enqueue_style( 'hejchris-msls-language-switcher' );
 }
 add_action( 'wp_enqueue_scripts', 'hejchris_msls_enqueue_base_css' );
+
+/**
+ * Loads the CSS of the SVG flags in the head if the page uses them.
+ *
+ * Looks at the elements of header, content and footer. Language switchers in
+ * components or nested templates load the file while rendering (enqueue_scripts()
+ * of the element), and so does the builder canvas.
+ *
+ * @since 1.1.0
+ *
+ * @return void
+ */
+function hejchris_msls_enqueue_flag_css(): void {
+	if ( ! hejchris_msls_requirements_met() || ! function_exists( 'bricks_is_builder_main' ) || bricks_is_builder_main() ) {
+		return;
+	}
+
+	if ( ! class_exists( '\HejChris\HejBricks\Msls\Elements\Language_Switcher' ) || ! isset( \Bricks\Database::$page_data ) ) {
+		return;
+	}
+
+	foreach ( array( 'header', 'content', 'footer' ) as $area ) {
+		$elements = \Bricks\Database::$page_data[ $area ] ?? array();
+
+		foreach ( is_array( $elements ) ? $elements : array() as $element ) {
+			if ( 'hejchris-msls-language-switcher' === ( $element['name'] ?? '' )
+				&& \HejChris\HejBricks\Msls\Elements\Language_Switcher::uses_svg_flags( (array) ( $element['settings'] ?? array() ) )
+			) {
+				\HejChris\HejBricks\Msls\Elements\Language_Switcher::enqueue_flag_css();
+				return;
+			}
+		}
+	}
+}
+add_action( 'wp_enqueue_scripts', 'hejchris_msls_enqueue_flag_css', 11 );

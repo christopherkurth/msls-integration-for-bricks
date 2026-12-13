@@ -47,6 +47,7 @@ The element uses the PNG flags of MSLS by default. Three SVG sets are available 
 - **Order:** setting of the element, then the default of the MSLS group, then the MSLS flags.
 - **Fallback:** if a set has no file for a language, this one flag comes from MSLS. The sets contain the flags for all locales WordPress has translations for.
 - **Regional flags:** Catalan, Basque, Galician, Welsh and Scottish Gaelic use their regional flag if the set has it.
+- **Languages without a country:** Luganda (`lug`) uses the flag of Uganda.
 - **Size:** in the style group "Flag". With SVG sets, the height counts and the width follows from the proportions. A width alone is converted into a height. Without a size, the flags are `1em` high.
 - **Shape:** square, rounded or circle. Circle needs a set with square flags, other sets use rounded instead.
 - **Border** and **Adjust in dark mode** (brightness and contrast). Dark mode is detected by the Bricks attribute `data-brx-theme` on the `<html>` element.
@@ -161,7 +162,7 @@ The SVG files are unmodified copies. Checksums and the exact source are in the `
 
 | Name | Version | License |
 | --- | --- | --- |
-| [Flag Icons](https://github.com/lipis/flag-icons) | <!-- flag-icons -->[v7.6.0](https://github.com/lipis/flag-icons/releases/tag/v7.6.0)<!-- /flag-icons --> | MIT, see [LICENSE](assets/flags/flag-icons/LICENSE) |
+| [Flag Icons](https://github.com/lipis/flag-icons) | <!-- flag-icons -->[v7.8.0](https://github.com/lipis/flag-icons/releases/tag/v7.8.0)<!-- /flag-icons --> | MIT, see [LICENSE](assets/flags/flag-icons/LICENSE) |
 | [Country Flags](https://github.com/hampusborgos/country-flags) | <!-- country-flags -->[`c09927e63705`](https://github.com/hampusborgos/country-flags/commit/c09927e63705529bbf59ca6684cd9b23225dddad)<!-- /country-flags --> | Public domain according to the README, see [NOTICE](assets/flags/country-flags/NOTICE.md) |
 
 Other restrictions can apply to the use of flags and national symbols.

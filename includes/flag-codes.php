@@ -7,6 +7,7 @@
  *
  * @package msls-integration-for-bricks
  * @since   1.1.0
+ * @since   1.1.1 Maps Luganda (lug) to the flag of Uganda.
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -14,7 +15,8 @@ defined( 'ABSPATH' ) || exit;
 /*
  * Special file names of MSLS (without extension) => flag code.
  * "ia" (ca_valencia) and "90" (pt_PT_ao90) are entries of the MSLS map that
- * point to files that do not exist.
+ * point to files that do not exist. "lug" (Luganda) has no entry in the MSLS
+ * map, so MSLS derives the file name from the locale; it gets the flag of Uganda.
  */
 const HEJCHRIS_MSLS_FLAG_ALIASES = array(
 	'arableague'    => 'arab',
@@ -25,6 +27,7 @@ const HEJCHRIS_MSLS_FLAG_ALIASES = array(
 	'wales'         => 'gb-wls',
 	'ia'            => 'es',
 	'90'            => 'pt',
+	'lug'           => 'ug',
 );
 
 /*

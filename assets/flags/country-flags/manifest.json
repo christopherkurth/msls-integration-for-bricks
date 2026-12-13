@@ -5,7 +5,7 @@
   "license": "Public domain (according to the README)",
   "license_sha256": "",
   "notice_sha256": "26e879f840fd6252527238ab33b47f786eeb1ef58857b51ec6a5e69df1951f37",
-  "fetched": "2026-12-06",
+  "fetched": "2026-12-13",
   "skipped": [],
   "locales": [
     "af",
@@ -93,6 +93,7 @@
     "ko_KR",
     "lo",
     "lt_LT",
+    "lug",
     "lv",
     "mk_MK",
     "ml_IN",
@@ -504,6 +505,10 @@
     },
     "ua.svg": {
       "sha256": "8b72b27e5bb712f269e28182fd85175175b65ebf8fd31fbff8e255a0058c54b9",
+      "ratio": 1.5
+    },
+    "ug.svg": {
+      "sha256": "f4512cc9fe389b8349a4e4ca04cd656f61c65aee562850384af17177f40a7856",
       "ratio": 1.5
     },
     "us.svg": {

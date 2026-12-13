@@ -1,11 +1,11 @@
 {
   "repository": "https://github.com/lipis/flag-icons",
-  "version": "v7.6.0",
-  "commit": "0d8909b00aa8418802a5abf2afa82356b129a7ef",
+  "version": "v7.8.0",
+  "commit": "02abcfbeab8f666ff7ba9080adcfb799f56f66a8",
   "license": "MIT",
   "license_sha256": "8f1195d55a2fd315a07d812328470ca9ba2abb78c8d317ff19619d5125e00cea",
   "notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "fetched": "2026-12-06",
+  "fetched": "2026-12-13",
   "skipped": [],
   "locales": [
     "af",
@@ -93,6 +93,7 @@
     "ko_KR",
     "lo",
     "lt_LT",
+    "lug",
     "lv",
     "mk_MK",
     "ml_IN",
@@ -187,7 +188,7 @@
       "ratio": 1.0
     },
     "1x1/ao.svg": {
-      "sha256": "b545e4418fe4c47d5b0fd754f768d0b1d119f6ba83b7d28012163eff624f3d56",
+      "sha256": "5f9669ac7ff56845c86f072b6677c2220b87aaba0f7b303aa5a2ba63c4e904cc",
       "ratio": 1.0
     },
     "1x1/ar.svg": {
@@ -195,7 +196,7 @@
       "ratio": 1.0
     },
     "1x1/arab.svg": {
-      "sha256": "cd15af827cfb1d4e821cb26cee20ec0c5eef6257f795699747d532580c93acf8",
+      "sha256": "e3dbe17845b30fe58348a48a90c623135ada4dae9dd0f7ca488433d2fdd394ea",
       "ratio": 1.0
     },
     "1x1/at.svg": {
@@ -203,7 +204,7 @@
       "ratio": 1.0
     },
     "1x1/au.svg": {
-      "sha256": "1e6796ab84bd35e76172ef329a5e9115911cce41b7fabdb6359e8f22aa7a2b7b",
+      "sha256": "6dbf26a2254325832ff714f0f5f5875054a05d7c7e4b540e5097ccc3e5442a28",
       "ratio": 1.0
     },
     "1x1/az.svg": {
@@ -211,7 +212,7 @@
       "ratio": 1.0
     },
     "1x1/ba.svg": {
-      "sha256": "07eced7b6889f979688e47b64837d6766fac076ef9c12e13696fb785c1fbe01d",
+      "sha256": "6da0e5936a9131a922e15b482a83c57eb347ba801ece580eaa416587f5db6756",
       "ratio": 1.0
     },
     "1x1/bd.svg": {
@@ -235,7 +236,7 @@
       "ratio": 1.0
     },
     "1x1/by.svg": {
-      "sha256": "821cf65558d95da1fee25bc609932dc2a6d29708e2c2a378bb68b641a061114f",
+      "sha256": "5c95d5b0f9bc45494f32e73f0c93e22078b664447e1e141cf05cf599092899bb",
       "ratio": 1.0
     },
     "1x1/ca.svg": {
@@ -251,15 +252,15 @@
       "ratio": 1.0
     },
     "1x1/cn.svg": {
-      "sha256": "b63401f452c90b70b8526d3bbb484f0343887c833a0fe61e755d2995a9d8a8f5",
+      "sha256": "ceb9bb5aac8ab99f0d7277590cf093bb5e10c1e797b87137cc615cc5e5f25960",
       "ratio": 1.0
     },
     "1x1/co.svg": {
-      "sha256": "596558a2df116d8f25ef8b298d9ebe01f65bde1d699b5d60c7b6df3b8742628d",
+      "sha256": "68cb47cdfd14fc579b00b97aa30d317f85123121971f91497f668283039ca340",
       "ratio": 1.0
     },
     "1x1/cr.svg": {
-      "sha256": "b70b33c4cce86afd95ebb368443872b06614df803bb37618cb8b7e8e36176571",
+      "sha256": "60ffbe4029daf0bb77cba5af70c4cd2d840db0ea5be0267bf7636d0600546093",
       "ratio": 1.0
     },
     "1x1/cz.svg": {
@@ -267,7 +268,7 @@
       "ratio": 1.0
     },
     "1x1/de.svg": {
-      "sha256": "c02c7eecdb7d56f92354979649cb3ab72a71a66841fa9772e1cf73b4d95e2938",
+      "sha256": "d28f236458ad3f349cdf0f483963583b36db9fb21c449243eaa154a2022d0ffc",
       "ratio": 1.0
     },
     "1x1/dk.svg": {
@@ -275,7 +276,7 @@
       "ratio": 1.0
     },
     "1x1/do.svg": {
-      "sha256": "0079b41e529c62666428fa3b396a5604d916bbad4e77a915b726c99ff0047e2c",
+      "sha256": "5ece744feec8e83005f1d2e158d0bead8420579804d0260edb367481e64bbfed",
       "ratio": 1.0
     },
     "1x1/dz.svg": {
@@ -287,7 +288,7 @@
       "ratio": 1.0
     },
     "1x1/ee.svg": {
-      "sha256": "9fbc0f51a32916819ccc55341c9affb819d3a420855f61323e6f89fd06e4c823",
+      "sha256": "c898aeb5b8d2e481ca6f114092b8af908eb53f188acb00d1f3496f83f4de4c4b",
       "ratio": 1.0
     },
     "1x1/es-ct.svg": {
@@ -303,7 +304,7 @@
       "ratio": 1.0
     },
     "1x1/es.svg": {
-      "sha256": "5b25031dbcd3ea6de9beeebfc1c1b2570278c3eada5f7d90150febe2c3d60199",
+      "sha256": "1dbbe11cf6b7fb28f13fd04a04eb217cb666353af7da0053fce0bb0363476700",
       "ratio": 1.0
     },
     "1x1/eu.svg": {
@@ -319,7 +320,7 @@
       "ratio": 1.0
     },
     "1x1/fr.svg": {
-      "sha256": "5cdc5047e8825c0866bc1fb9c69cb3b4505fc32c379fefd05db2d1b483b01f20",
+      "sha256": "a459a088011643bdb70a7822f8336f97146be0a9dbdbecec2704e77746482765",
       "ratio": 1.0
     },
     "1x1/gb-sct.svg": {
@@ -327,11 +328,11 @@
       "ratio": 1.0
     },
     "1x1/gb-wls.svg": {
-      "sha256": "f4a5d2e86452ed15f27c442858f1ae36d11019cef88d99ac4c6921c01992043c",
+      "sha256": "78074fdd0b1e6612d0e325f3757140f6eaf2a3f1d0a20231891be6ae6799b6e6",
       "ratio": 1.0
     },
     "1x1/gb.svg": {
-      "sha256": "c9024642b4a233b316ddc9a0c395d7b25e71499e53d2ecea0d5b89a8202c7b81",
+      "sha256": "bc93d45d8b1a70ff5194e52b4107e2806938e068c90e78f7605358cab16ab490",
       "ratio": 1.0
     },
     "1x1/ge.svg": {
@@ -343,19 +344,19 @@
       "ratio": 1.0
     },
     "1x1/gt.svg": {
-      "sha256": "a3c7e6a841ac5d5c18e07d09482b99ebc23e2254fb05e55ffc9dd707ac1f18ad",
+      "sha256": "22505166fa6f620815771489787ce633b5c87d7ac76aa7f5b543d4adfec21f32",
       "ratio": 1.0
     },
     "1x1/hk.svg": {
-      "sha256": "cb99edfd524c8cce7138169048e8d084f5954650ff1216dca1da3244da45840d",
+      "sha256": "51147a0036cd2d596808a00d7dd6137e7d7dedd9ac421e5d5491c75bedb66fde",
       "ratio": 1.0
     },
     "1x1/hr.svg": {
-      "sha256": "8bdbc317d1dfce6db912cea26309f8e68c4d1f62a9b87e9392f310ae3a090689",
+      "sha256": "2e03ec6631d37a5040fe7ff53e9ac02af4ce4b2da101de18120d6c62c4ddf49b",
       "ratio": 1.0
     },
     "1x1/hu.svg": {
-      "sha256": "9e6bc6d77a4693c644cd5b76baab3840908e486bbedc37d175be3568ec4497d3",
+      "sha256": "abb2e894e18b7ece145dbeeedd6495de33701aec972fe1dcde67ec52e0e52fb9",
       "ratio": 1.0
     },
     "1x1/id.svg": {
@@ -395,11 +396,11 @@
       "ratio": 1.0
     },
     "1x1/kn.svg": {
-      "sha256": "dc5eff370c714efda10632601f6db32d056a86a5953112f01fed0d6c3904cfab",
+      "sha256": "f5b7663064de2df5768b7779d19b110c429dcd8cb20cccdc7bb0a9e1fc8017a1",
       "ratio": 1.0
     },
     "1x1/kr.svg": {
-      "sha256": "b6296bfd41e2dc402329ff831cd69d8cece37c5f65541af84805ffd3524152b7",
+      "sha256": "0334f3ab7f8b8fcf1dc48841b38a00e2b3e13efc9b8100d038a2f350e5032c0b",
       "ratio": 1.0
     },
     "1x1/kz.svg": {
@@ -439,11 +440,11 @@
       "ratio": 1.0
     },
     "1x1/mx.svg": {
-      "sha256": "4768f4c45dbfadcd170a789796d022074152227d3c9722d937d277ddc5be35b2",
+      "sha256": "4b11aef12fea2325fe2af86288099a050d3bd37f04de4148282f5727e2d9407d",
       "ratio": 1.0
     },
     "1x1/my.svg": {
-      "sha256": "855239180133f98046893a144679d56a44d4637766d9e89fc11b0571ee67b2c1",
+      "sha256": "8fb33a7335b2f4933ec39f7ec1f930ae2469a2ed9c0ec37de8b42d088eaecba7",
       "ratio": 1.0
     },
     "1x1/nl.svg": {
@@ -451,19 +452,19 @@
       "ratio": 1.0
     },
     "1x1/no.svg": {
-      "sha256": "55fc156481df6bae1caf426dcc4c754fa8999bfdf6855a345ec6d69ee4cce160",
+      "sha256": "3cad6f8854fa9967452e758a3f72fdbf7be072202b6bac07216380499adb7bdc",
       "ratio": 1.0
     },
     "1x1/np.svg": {
-      "sha256": "ba25a92555ba89507f637ed75c10a5517943c42aad1e9a37821cbd7e6cb223a0",
+      "sha256": "b1efb25135bbfae193bfe5000010c84158d3dc3eccb864dbf876fa9dd6566b3f",
       "ratio": 1.0
     },
     "1x1/nz.svg": {
-      "sha256": "9e6e1d5e93535fdc029d9cc64c1acab7e08684f77efa5c940117f78693d13923",
+      "sha256": "a224eaec35565c40d27ae25ec840bf01cba02fb49dcd74fe58adfc1d70f8190f",
       "ratio": 1.0
     },
     "1x1/pe.svg": {
-      "sha256": "c98524841c8a14c96bd54b75c6b94d8d25d15fbd090dff168d4143a4e692149e",
+      "sha256": "2858753292394475e977af654c80ad316cef92053cbcb732e0b25eb9a8fc7bc4",
       "ratio": 1.0
     },
     "1x1/pf.svg": {
@@ -475,7 +476,7 @@
       "ratio": 1.0
     },
     "1x1/pk.svg": {
-      "sha256": "0e6af6f3df942e03ea73c5a159008b9c35024c0f945a5847bec48e14decee493",
+      "sha256": "b1f0408176523b13c63efbb4a4b81d3767b4aac1911149625d693b4963ebdf9b",
       "ratio": 1.0
     },
     "1x1/pl.svg": {
@@ -491,7 +492,7 @@
       "ratio": 1.0
     },
     "1x1/ro.svg": {
-      "sha256": "b56a867aaac5c463cce1afe988fc0b173f19b91f2f3687b9be0757b2b65bfe6b",
+      "sha256": "bd72cbd73f8dcbcfee93118285f72ac898eee745473805abe7cc5ac0229530c6",
       "ratio": 1.0
     },
     "1x1/rs.svg": {
@@ -519,7 +520,7 @@
       "ratio": 1.0
     },
     "1x1/tr.svg": {
-      "sha256": "d83c3693b0629a1274ec11247b47c6dc569ec205f12a6b6b46ab206b9cc2a247",
+      "sha256": "881bb07548c09feb455c20cf7885a54e0ff7f851c751c6945c3eb1e8d64ec06a",
       "ratio": 1.0
     },
     "1x1/tw.svg": {
@@ -528,6 +529,10 @@
     },
     "1x1/ua.svg": {
       "sha256": "fd9ad29bfc8e063afc8f6b5a89c618a2dcfab43bd87a817e76c7e8a3e93cc2f3",
+      "ratio": 1.0
+    },
+    "1x1/ug.svg": {
+      "sha256": "add8dfbb1ab863a0ffcd677de8abb1888c4dcc60f070ad512c8d3c71eee08db3",
       "ratio": 1.0
     },
     "1x1/us.svg": {
@@ -567,7 +572,7 @@
       "ratio": 1.3333
     },
     "4x3/ao.svg": {
-      "sha256": "3a4b1f9b0c95729b128ed86c7446ce82733f29ad9f6387e7a2ca951fa488e763",
+      "sha256": "a49b221d2b40ecd34b09fa217218b9be3f680ea96bbda832bab61b69c053511b",
       "ratio": 1.3333
     },
     "4x3/ar.svg": {
@@ -575,7 +580,7 @@
       "ratio": 1.3333
     },
     "4x3/arab.svg": {
-      "sha256": "ad315ef12a58e48545f16561e7b8d1327e9d6d1e72dccac69b0f280d23b7037f",
+      "sha256": "d1ce678f778344edb099f242e91e602d2fca94f92a4b6bcb613bea633e6ce77f",
       "ratio": 1.3333
     },
     "4x3/at.svg": {
@@ -583,7 +588,7 @@
       "ratio": 1.3333
     },
     "4x3/au.svg": {
-      "sha256": "cbb2206c5e59a25d79228306af973666a191e163f0ae337681f447977e6edb18",
+      "sha256": "322fe42c349f03dcb7266cd74191223f2c036c723cbf06b72fe3a58f8c4af22a",
       "ratio": 1.3333
     },
     "4x3/az.svg": {
@@ -591,7 +596,7 @@
       "ratio": 1.3333
     },
     "4x3/ba.svg": {
-      "sha256": "b321fe9b47c1cd741c61b330aee66cf00550622a6a9e740161a9f240a14e0787",
+      "sha256": "bce96785a1367e68a05a50384d344d071f2ff3df86cc98d9e5b85b042073b71f",
       "ratio": 1.3333
     },
     "4x3/bd.svg": {
@@ -615,7 +620,7 @@
       "ratio": 1.3333
     },
     "4x3/by.svg": {
-      "sha256": "a1efa44ad1167d6d77abbe59ce85aa3a68ff4bd57af79454c08a3ade5c178578",
+      "sha256": "497b541858319f75536f48ee935e07a49a34ac8c131dacd913cd37c27f5ad961",
       "ratio": 1.3333
     },
     "4x3/ca.svg": {
@@ -631,15 +636,15 @@
       "ratio": 1.3333
     },
     "4x3/cn.svg": {
-      "sha256": "981da9bdf82d48e31691f20578cefcb26cf7d0bd95e4ebd5c0df00bdfe988c1a",
+      "sha256": "94d920e95e23b944c47cb6b37da1796f7ef060877cd7f7395c6f3db7257e87ee",
       "ratio": 1.3333
     },
     "4x3/co.svg": {
-      "sha256": "6bab3c96c1657510c6e49354dd40203c69401bee54da497392ab9267334e5fd4",
+      "sha256": "78c7f9ab5e00c4a9930f44b8c773724678821a1cbe02e14ef3fdfdc8e339f887",
       "ratio": 1.3333
     },
     "4x3/cr.svg": {
-      "sha256": "4775ef01d28b8a887cde3dbe2826466ed77c87aae4d00517c99d4977afdbdc20",
+      "sha256": "a2d2efbb263a9f0e76d7edac5b23b2e5e418f9da3f18fac45d8b99eda8c09d14",
       "ratio": 1.3333
     },
     "4x3/cz.svg": {
@@ -647,7 +652,7 @@
       "ratio": 1.3333
     },
     "4x3/de.svg": {
-      "sha256": "efd480af5a154a7651f29da23ee0d09dbc892410fb4041898ddf8face336c575",
+      "sha256": "9b64b096a76f28555c24097ddd98eda7e0f759aae7454449a8108846b2550166",
       "ratio": 1.3333
     },
     "4x3/dk.svg": {
@@ -655,7 +660,7 @@
       "ratio": 1.3333
     },
     "4x3/do.svg": {
-      "sha256": "02e5f5efbc60a73716f754ecb3f112dcccfeab1da925cb7b8a1764736a3a3ebd",
+      "sha256": "4a6ed0a4846878a97b59035c6d28a2994e1c09fff3b4864f06bc85bcb555dc62",
       "ratio": 1.3333
     },
     "4x3/dz.svg": {
@@ -663,11 +668,11 @@
       "ratio": 1.3333
     },
     "4x3/ec.svg": {
-      "sha256": "4472b0618e2f5e31d31d16c0d7d811310c33b07d5a101b54f60fcb7ec84d1d4d",
+      "sha256": "3625ded1d9f748cdbfa07e000ff739116d933f7053ad7b4b98f0bdcf941af00c",
       "ratio": 1.3333
     },
     "4x3/ee.svg": {
-      "sha256": "25642310e287fbdc02e1ac3e0e08fadca9a32eae195f67b6863bf0fc6247176b",
+      "sha256": "425e5ae8d9ec15caa42e05d4555b4c1c305a3cd234868cd16c837e540e1ec0e0",
       "ratio": 1.3333
     },
     "4x3/es-ct.svg": {
@@ -679,11 +684,11 @@
       "ratio": 1.3333
     },
     "4x3/es-pv.svg": {
-      "sha256": "df3beb6c83af9f45226eeef3f43a2c5b9d2c52017d3b26f57c656632cc6ee1d8",
+      "sha256": "f8f6d645c95e17563896415bc2cb825c30f902c19ae7dd58f402396e49912659",
       "ratio": 1.3333
     },
     "4x3/es.svg": {
-      "sha256": "f9cfaff858e95f830733ade9591037b5322dfb5827a53b70956a3d190bb49b9a",
+      "sha256": "2ef8bb53b96c20d99c27b3ee36e4723a78429c6077f8d4658f63085b110bea20",
       "ratio": 1.3333
     },
     "4x3/eu.svg": {
@@ -699,7 +704,7 @@
       "ratio": 1.3333
     },
     "4x3/fr.svg": {
-      "sha256": "a526851c372e3372b1596be71af355ea72b1650bbc4c06e6e2c226900d3de6cc",
+      "sha256": "d4ac2224848ee65ccacbaeddae54809db7e7347274e25add1f762c8a2fbf7da9",
       "ratio": 1.3333
     },
     "4x3/gb-sct.svg": {
@@ -711,7 +716,7 @@
       "ratio": 1.3333
     },
     "4x3/gb.svg": {
-      "sha256": "c8be1e7208798a4ae692ee1e937065d498bb29e741943f6172b29118b8ed8066",
+      "sha256": "b00396451ed507f48a49d43bea036a3cc7f5ff176864b8d576d8c65ae4cc4e76",
       "ratio": 1.3333
     },
     "4x3/ge.svg": {
@@ -723,19 +728,19 @@
       "ratio": 1.3333
     },
     "4x3/gt.svg": {
-      "sha256": "a20814d011af90ab2e80ea88eae9928cfce824cb9b50edf7b74ce2a98a159059",
+      "sha256": "4bea68ff50d1217a02d64d79d6a1bb9917f137675d4887b104c6f544eac09684",
       "ratio": 1.3333
     },
     "4x3/hk.svg": {
-      "sha256": "d9d142b2b97ec3b8190bff3802072c1b4f15573a679eead89a0ce59986dcad0c",
+      "sha256": "baa900a9ce77f8d5020e66b3d64019928a3ea6251756a2ce26d6e14a7367378c",
       "ratio": 1.3333
     },
     "4x3/hr.svg": {
-      "sha256": "3c98eae5ee93f0d75e10170beb96e26908830e2e6f7f7af2a4b281a097aeb946",
+      "sha256": "f6db0eb906b48dc7b4d6da48e8a73ccedff47ee2f972d0cca16d231913880154",
       "ratio": 1.3333
     },
     "4x3/hu.svg": {
-      "sha256": "4891ce591bf29b5b68609c29d973a30f1ef109032d8dab369208d0d5f615bc74",
+      "sha256": "0ec8019e178aede064352d05c10545e2221c6cc6d578555b1a368cbf1b4cca21",
       "ratio": 1.3333
     },
     "4x3/id.svg": {
@@ -775,11 +780,11 @@
       "ratio": 1.3333
     },
     "4x3/kn.svg": {
-      "sha256": "0832acb7396986c7ba99bdfdadc563df322363f91659775f14aeeeacdd546c7e",
+      "sha256": "76f9b19a0770421e83ff77381423fc708aa7fc1b3fbc817408630b457c926c36",
       "ratio": 1.3333
     },
     "4x3/kr.svg": {
-      "sha256": "7a6cd5b51d0e2841ed8b79b1147ad8a66cf3c09f6344d4a63b5e4413ffa5d15b",
+      "sha256": "39c217eb3f69199af64bdd02f911ab09c09441efc254dec522a3730f01d2b76d",
       "ratio": 1.3333
     },
     "4x3/kz.svg": {
@@ -823,7 +828,7 @@
       "ratio": 1.3333
     },
     "4x3/my.svg": {
-      "sha256": "bb30e84a099d2d9dc286ab091bdd40ae7a8e332eb49827f2df4f11803e613667",
+      "sha256": "1b254b5b2f8277543ffcb9662620c28a4118e398acb22cb48cac1c6e3718e091",
       "ratio": 1.3333
     },
     "4x3/nl.svg": {
@@ -831,19 +836,19 @@
       "ratio": 1.3333
     },
     "4x3/no.svg": {
-      "sha256": "ceea17af051dceefd5759a824213eb40ac8a8095aa88a6874a7bbc8de637357a",
+      "sha256": "e15687acb9338c969671c498668b5b1e657063f493d4b79b37469f42259002c0",
       "ratio": 1.3333
     },
     "4x3/np.svg": {
-      "sha256": "b84c02e2fa659d0be6fc6b5963d5e9fbd25c3a6ab4d469aa61f1e3cdbd3f4637",
+      "sha256": "d3180f9b351746326f022bbcccfb0dd3dd19dd5755d8fa638a6b2d6bdc9f2877",
       "ratio": 1.3333
     },
     "4x3/nz.svg": {
-      "sha256": "794a2c8c09796090ab748a74bc35aed825e701eaddc46b138f300401ac9a25cd",
+      "sha256": "8fca747e1e3790d7a4b7392dbcd1ca64a623abb94268db98cbaf0695040d985e",
       "ratio": 1.3333
     },
     "4x3/pe.svg": {
-      "sha256": "e9dd299d453d9c173203e60f69623ef2148dbee24b2a1763328e94d4dfece05f",
+      "sha256": "dbcb666ecb50f85dc3b78f21e4778edce1c11031c753e53c2100e8fa98964419",
       "ratio": 1.3333
     },
     "4x3/pf.svg": {
@@ -855,7 +860,7 @@
       "ratio": 1.3333
     },
     "4x3/pk.svg": {
-      "sha256": "89e851c0d541d8166b297e13bed97e0cb500bdb4ae48fd83a86b606a078352a8",
+      "sha256": "74edde225fb330b46ca519d3bd3870dedbb6ca303632bc4e1f7ef20b6b933a43",
       "ratio": 1.3333
     },
     "4x3/pl.svg": {
@@ -871,7 +876,7 @@
       "ratio": 1.3333
     },
     "4x3/ro.svg": {
-      "sha256": "17a3a747fc5e63302aaa670a667e5812f3676f46768e5a3e87b254bd41762840",
+      "sha256": "c5d06f23f11f201ad37ee1eb820097378750dd1a3b59ec1f5d00218f001ef2e1",
       "ratio": 1.3333
     },
     "4x3/rs.svg": {
@@ -899,7 +904,7 @@
       "ratio": 1.3333
     },
     "4x3/tr.svg": {
-      "sha256": "256a1d6afbedb9f731566982331a1cd1ad14aba211b8a61d338855879505e74f",
+      "sha256": "d2ffb5253aaa9c85c36c20058ce2402292e47bed34217e939c3b5da6886279e4",
       "ratio": 1.3333
     },
     "4x3/tw.svg": {
@@ -908,6 +913,10 @@
     },
     "4x3/ua.svg": {
       "sha256": "b7892e2bee1b25eb5407d6f5249b020dcece29ee1c9cc1a8a6a10c4f38ce6801",
+      "ratio": 1.3333
+    },
+    "4x3/ug.svg": {
+      "sha256": "ab6aa03e1324d54ffbed5ea4560f757797f4729da58fc977527cedd586e928a5",
       "ratio": 1.3333
     },
     "4x3/us.svg": {

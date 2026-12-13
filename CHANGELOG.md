@@ -4,6 +4,19 @@ All notable changes to MSLS Integration for Bricks.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.1] – 2026-12-13
+
+Tested with: WordPress 7.2 · MSLS 3.1.1 · Bricks 2.5 · PHP 8.4
+
+### Added
+
+- Luganda (`lug`, new WordPress locale) uses the flag of Uganda: `ug.svg` added to Flag Icons 4:3, Flag Icons 1:1 and Country Flags (unchanged upstream state c09927e63705)
+
+### Changed
+
+- Tested with WordPress 7.2, MSLS 3.1.1 and Bricks 2.5 (`Tested up to: 7.2`)
+- Flag Icons updated to v7.8.0 (60 files with graphic changes only, same proportions)
+
 ## [1.1.0] – 2026-12-06
 
 Tested with: WordPress 7.1.5 · MSLS 3.1.0 · Bricks 2.5-rc · PHP 8.4

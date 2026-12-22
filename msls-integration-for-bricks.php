@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       MSLS Integration for Bricks
  * Description:       Language switcher element and translation links in the Bricks page settings, based on the Multisite Language Switcher.
- * Version:           1.1.1
+ * Version:           1.1.2
  * Requires at least: 6.5
  * Requires PHP:      8.3
  * Requires Plugins:  multisite-language-switcher

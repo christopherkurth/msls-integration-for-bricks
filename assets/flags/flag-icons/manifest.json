@@ -6,7 +6,14 @@
   "license_sha256": "8f1195d55a2fd315a07d812328470ca9ba2abb78c8d317ff19619d5125e00cea",
   "notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "fetched": "2026-12-13",
-  "skipped": [],
+  "skipped": [
+    {
+      "version": "v7.9.0",
+      "commit": "0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499",
+      "fingerprint": "0470f6dc8b57c0d3474962f8fb6d9b0c5276002c6488afcf5fe76e49e869836f",
+      "date": "2026-12-22"
+    }
+  ],
   "locales": [
     "af",
     "am",
